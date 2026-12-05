@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T00:22:49.207772+00:00",
+  "updated_at": "2026-12-05T14:55:33.746017+00:00",
   "keep_hours": 0,
-  "total_videos": 358,
+  "total_videos": 359,
   "channels": [
     {
       "channel_name": "小Lin说",
@@ -18,8 +18,8 @@
           "url": "https://www.youtube.com/watch?v=p5bC9gIP3hQ",
           "embed_url": "https://www.youtube.com/embed/p5bC9gIP3hQ",
           "duration_seconds": 1329,
-          "view_count": 414536,
-          "like_count": 6769
+          "view_count": 1144788,
+          "like_count": 14513
         },
         {
           "id": "BHQEtI_JZhg",
@@ -30,8 +30,8 @@
           "url": "https://www.youtube.com/watch?v=BHQEtI_JZhg",
           "embed_url": "https://www.youtube.com/embed/BHQEtI_JZhg",
           "duration_seconds": 765,
-          "view_count": 2114350,
-          "like_count": 14436
+          "view_count": 2131724,
+          "like_count": 14554
         },
         {
           "id": "wu0zS1AuI_E",
@@ -42,8 +42,8 @@
           "url": "https://www.youtube.com/watch?v=wu0zS1AuI_E",
           "embed_url": "https://www.youtube.com/embed/wu0zS1AuI_E",
           "duration_seconds": 834,
-          "view_count": 1660970,
-          "like_count": 14734
+          "view_count": 1664334,
+          "like_count": 14763
         },
         {
           "id": "R1-j8TFlqCo",
@@ -54,8 +54,8 @@
           "url": "https://www.youtube.com/watch?v=R1-j8TFlqCo",
           "embed_url": "https://www.youtube.com/embed/R1-j8TFlqCo",
           "duration_seconds": 1797,
-          "view_count": 3564827,
-          "like_count": 27738
+          "view_count": 3569189,
+          "like_count": 27770
         },
         {
           "id": "T7z71yENz94",
@@ -66,8 +66,8 @@
           "url": "https://www.youtube.com/watch?v=T7z71yENz94",
           "embed_url": "https://www.youtube.com/embed/T7z71yENz94",
           "duration_seconds": 632,
-          "view_count": 1386227,
-          "like_count": 12032
+          "view_count": 1386713,
+          "like_count": 12038
         },
         {
           "id": "8BN8p5xDkzw",
@@ -78,8 +78,8 @@
           "url": "https://www.youtube.com/watch?v=8BN8p5xDkzw",
           "embed_url": "https://www.youtube.com/embed/8BN8p5xDkzw",
           "duration_seconds": 943,
-          "view_count": 2338795,
-          "like_count": 16927
+          "view_count": 2339599,
+          "like_count": 16931
         },
         {
           "id": "l38ceFOWOAE",
@@ -90,8 +90,8 @@
           "url": "https://www.youtube.com/watch?v=l38ceFOWOAE",
           "embed_url": "https://www.youtube.com/embed/l38ceFOWOAE",
           "duration_seconds": 1359,
-          "view_count": 1989120,
-          "like_count": 19765
+          "view_count": 1990483,
+          "like_count": 19774
         },
         {
           "id": "fKoWrF49Qo8",
@@ -102,8 +102,8 @@
           "url": "https://www.youtube.com/watch?v=fKoWrF49Qo8",
           "embed_url": "https://www.youtube.com/embed/fKoWrF49Qo8",
           "duration_seconds": 1254,
-          "view_count": 829703,
-          "like_count": 15062
+          "view_count": 830791,
+          "like_count": 15070
         },
         {
           "id": "OcKl98ZQbMQ",
@@ -114,8 +114,8 @@
           "url": "https://www.youtube.com/watch?v=OcKl98ZQbMQ",
           "embed_url": "https://www.youtube.com/embed/OcKl98ZQbMQ",
           "duration_seconds": 1169,
-          "view_count": 1672549,
-          "like_count": 30933
+          "view_count": 1675543,
+          "like_count": 30951
         },
         {
           "id": "wpb-DrbhEiY",
@@ -126,8 +126,8 @@
           "url": "https://www.youtube.com/watch?v=wpb-DrbhEiY",
           "embed_url": "https://www.youtube.com/embed/wpb-DrbhEiY",
           "duration_seconds": 1328,
-          "view_count": 1634063,
-          "like_count": 31271
+          "view_count": 1634464,
+          "like_count": 31275
         },
         {
           "id": "7oF-JqEtWDU",
@@ -138,8 +138,8 @@
           "url": "https://www.youtube.com/watch?v=7oF-JqEtWDU",
           "embed_url": "https://www.youtube.com/embed/7oF-JqEtWDU",
           "duration_seconds": 1745,
-          "view_count": 443801,
-          "like_count": 7022
+          "view_count": 444036,
+          "like_count": 7024
         },
         {
           "id": "mcTAHffEkIw",
@@ -150,7 +150,7 @@
           "url": "https://www.youtube.com/watch?v=mcTAHffEkIw",
           "embed_url": "https://www.youtube.com/embed/mcTAHffEkIw",
           "duration_seconds": 1212,
-          "view_count": 1088202,
+          "view_count": 1088369,
           "like_count": 19176
         },
         {
@@ -162,8 +162,8 @@
           "url": "https://www.youtube.com/watch?v=7qWH7e_AEDs",
           "embed_url": "https://www.youtube.com/embed/7qWH7e_AEDs",
           "duration_seconds": 1728,
-          "view_count": 2352298,
-          "like_count": 27826
+          "view_count": 2358086,
+          "like_count": 27844
         },
         {
           "id": "TxWErg5JBpk",
@@ -174,8 +174,8 @@
           "url": "https://www.youtube.com/watch?v=TxWErg5JBpk",
           "embed_url": "https://www.youtube.com/embed/TxWErg5JBpk",
           "duration_seconds": 2751,
-          "view_count": 479415,
-          "like_count": 10342
+          "view_count": 479584,
+          "like_count": 10347
         },
         {
           "id": "HeVuAKDtWX8",
@@ -186,7 +186,7 @@
           "url": "https://www.youtube.com/watch?v=HeVuAKDtWX8",
           "embed_url": "https://www.youtube.com/embed/HeVuAKDtWX8",
           "duration_seconds": 1256,
-          "view_count": 1873359,
+          "view_count": 1873625,
           "like_count": 41091
         },
         {
@@ -198,8 +198,8 @@
           "url": "https://www.youtube.com/watch?v=Lb60mjM5B1U",
           "embed_url": "https://www.youtube.com/embed/Lb60mjM5B1U",
           "duration_seconds": 926,
-          "view_count": 1249710,
-          "like_count": 32408
+          "view_count": 1249937,
+          "like_count": 32409
         },
         {
           "id": "mU_jDXfjYTA",
@@ -210,8 +210,8 @@
           "url": "https://www.youtube.com/watch?v=mU_jDXfjYTA",
           "embed_url": "https://www.youtube.com/embed/mU_jDXfjYTA",
           "duration_seconds": 1130,
-          "view_count": 1214338,
-          "like_count": 22078
+          "view_count": 1214615,
+          "like_count": 22077
         },
         {
           "id": "Hbu1xkXcPNU",
@@ -222,8 +222,8 @@
           "url": "https://www.youtube.com/watch?v=Hbu1xkXcPNU",
           "embed_url": "https://www.youtube.com/embed/Hbu1xkXcPNU",
           "duration_seconds": 2061,
-          "view_count": 1170502,
-          "like_count": 19064
+          "view_count": 1171408,
+          "like_count": 19066
         },
         {
           "id": "gFtlAMEVmcs",
@@ -234,8 +234,8 @@
           "url": "https://www.youtube.com/watch?v=gFtlAMEVmcs",
           "embed_url": "https://www.youtube.com/embed/gFtlAMEVmcs",
           "duration_seconds": 2635,
-          "view_count": 1895834,
-          "like_count": 49456
+          "view_count": 1896033,
+          "like_count": 49461
         },
         {
           "id": "hhtMlRZLJ0g",
@@ -246,7 +246,7 @@
           "url": "https://www.youtube.com/watch?v=hhtMlRZLJ0g",
           "embed_url": "https://www.youtube.com/embed/hhtMlRZLJ0g",
           "duration_seconds": 2149,
-          "view_count": 1387218,
+          "view_count": 1387492,
           "like_count": 18233
         },
         {
@@ -258,8 +258,8 @@
           "url": "https://www.youtube.com/watch?v=P-NmMX9rlYQ",
           "embed_url": "https://www.youtube.com/embed/P-NmMX9rlYQ",
           "duration_seconds": 1235,
-          "view_count": 1003150,
-          "like_count": 17746
+          "view_count": 1003441,
+          "like_count": 17748
         },
         {
           "id": "zsFTTKNLcXM",
@@ -270,8 +270,8 @@
           "url": "https://www.youtube.com/watch?v=zsFTTKNLcXM",
           "embed_url": "https://www.youtube.com/embed/zsFTTKNLcXM",
           "duration_seconds": 1903,
-          "view_count": 2378298,
-          "like_count": 34298
+          "view_count": 2379315,
+          "like_count": 34302
         },
         {
           "id": "SdZ-hvVdFTk",
@@ -282,7 +282,7 @@
           "url": "https://www.youtube.com/watch?v=SdZ-hvVdFTk",
           "embed_url": "https://www.youtube.com/embed/SdZ-hvVdFTk",
           "duration_seconds": 1146,
-          "view_count": 1400356,
+          "view_count": 1400406,
           "like_count": 34388
         },
         {
@@ -294,8 +294,8 @@
           "url": "https://www.youtube.com/watch?v=uQJF5fcjFbg",
           "embed_url": "https://www.youtube.com/embed/uQJF5fcjFbg",
           "duration_seconds": 1937,
-          "view_count": 4128436,
-          "like_count": 41526
+          "view_count": 4129339,
+          "like_count": 41531
         },
         {
           "id": "HTa1uc_kmHQ",
@@ -306,7 +306,7 @@
           "url": "https://www.youtube.com/watch?v=HTa1uc_kmHQ",
           "embed_url": "https://www.youtube.com/embed/HTa1uc_kmHQ",
           "duration_seconds": 967,
-          "view_count": 987471,
+          "view_count": 987550,
           "like_count": 16789
         }
       ]
@@ -318,6 +318,18 @@
       "lang": "cn",
       "videos": [
         {
+          "id": "eok48ba3f7k",
+          "title": "以色列箭-4首次試射 伊朗撕掉2000公里射程上限 俄羅斯暗中助攻洲際導彈 箭式反導系統40年攻防全解析｜馬克時空",
+          "description": "以色列國防部12月2日宣布，新一代反導攔截彈箭-4完成首次飛行測試。就在幾週前，伊朗革命衛隊剛宣布放棄維持近10年的2000公里導彈射程自限；《華爾街日報》也報導，俄羅斯正協助伊朗仿製洲際導彈發動機RD-250。伊朗的矛越來越長，以色列的盾也必須越來越強。這一期，我們以箭-4試射為引子，完整解析箭式反導系統40年的攻防歷程。\n\n00:50　箭-4首飛「成功」的含義\n03:31　從星戰計畫到箭-2\n",
+          "thumbnail": "https://i.ytimg.com/vi/eok48ba3f7k/maxresdefault.jpg",
+          "published_at": "2026-12-05T11:00:04Z",
+          "url": "https://www.youtube.com/watch?v=eok48ba3f7k",
+          "embed_url": "https://www.youtube.com/embed/eok48ba3f7k",
+          "duration_seconds": 789,
+          "view_count": 11890,
+          "like_count": 360
+        },
+        {
           "id": "IA9F_ZN767U",
           "title": "無人戰機真的有武器了 FQ-42A復仇者彈艙射AIM-120 MQ-28幽靈蝙蝠投射小直徑炸彈 美國要造500架CCA｜馬克時空",
           "description": "#馬克時空  #無人戰機 #忠誠僚機 #無人僚機 #CCA  #FQ42A #FQ42復仇者 #MQ28 #MQ28幽靈蝙蝠 #FQ44A #FQ44怒火 \n兩天之內，美澳兩國的無人僚機都在武器測試上有了突破。11月30日，通用原子公司宣布，YFQ-42A「復仇者」在加州莫哈韋沙漠上空，從內置彈艙發射了一枚AIM-120導彈。這是全世界第一架從彈艙發射空對空導彈的協同作戰飛機（CCA）。12月1日",
@@ -326,8 +338,8 @@
           "url": "https://www.youtube.com/watch?v=IA9F_ZN767U",
           "embed_url": "https://www.youtube.com/embed/IA9F_ZN767U",
           "duration_seconds": 726,
-          "view_count": 44275,
-          "like_count": 853
+          "view_count": 46991,
+          "like_count": 892
         },
         {
           "id": "ZVXHbTh03lc",
@@ -338,8 +350,8 @@
           "url": "https://www.youtube.com/watch?v=ZVXHbTh03lc",
           "embed_url": "https://www.youtube.com/embed/ZVXHbTh03lc",
           "duration_seconds": 760,
-          "view_count": 76415,
-          "like_count": 922
+          "view_count": 77898,
+          "like_count": 933
         },
         {
           "id": "9oBlsIbuBNs",
@@ -350,8 +362,8 @@
           "url": "https://www.youtube.com/watch?v=9oBlsIbuBNs",
           "embed_url": "https://www.youtube.com/embed/9oBlsIbuBNs",
           "duration_seconds": 697,
-          "view_count": 206444,
-          "like_count": 1874
+          "view_count": 208225,
+          "like_count": 1884
         },
         {
           "id": "5sYE_jDpSdc",
@@ -362,8 +374,8 @@
           "url": "https://www.youtube.com/watch?v=5sYE_jDpSdc",
           "embed_url": "https://www.youtube.com/embed/5sYE_jDpSdc",
           "duration_seconds": 841,
-          "view_count": 46155,
-          "like_count": 531
+          "view_count": 46382,
+          "like_count": 533
         },
         {
           "id": "01btV0CeZdI",
@@ -374,8 +386,8 @@
           "url": "https://www.youtube.com/watch?v=01btV0CeZdI",
           "embed_url": "https://www.youtube.com/embed/01btV0CeZdI",
           "duration_seconds": 819,
-          "view_count": 181830,
-          "like_count": 1308
+          "view_count": 181932,
+          "like_count": 1310
         }
       ]
     },
@@ -394,8 +406,8 @@
           "url": "https://www.youtube.com/watch?v=r0H1u_lGv4Q",
           "embed_url": "https://www.youtube.com/embed/r0H1u_lGv4Q",
           "duration_seconds": 1833,
-          "view_count": 639714,
-          "like_count": 2578
+          "view_count": 646674,
+          "like_count": 2593
         },
         {
           "id": "ZePPpQLAhcU",
@@ -406,8 +418,8 @@
           "url": "https://www.youtube.com/watch?v=ZePPpQLAhcU",
           "embed_url": "https://www.youtube.com/embed/ZePPpQLAhcU",
           "duration_seconds": 1528,
-          "view_count": 842054,
-          "like_count": 4068
+          "view_count": 842427,
+          "like_count": 4070
         },
         {
           "id": "ZrsBByfOvxI",
@@ -418,8 +430,8 @@
           "url": "https://www.youtube.com/watch?v=ZrsBByfOvxI",
           "embed_url": "https://www.youtube.com/embed/ZrsBByfOvxI",
           "duration_seconds": 1685,
-          "view_count": 503894,
-          "like_count": 2260
+          "view_count": 504265,
+          "like_count": 2262
         },
         {
           "id": "jPSsn2IEoOA",
@@ -430,8 +442,8 @@
           "url": "https://www.youtube.com/watch?v=jPSsn2IEoOA",
           "embed_url": "https://www.youtube.com/embed/jPSsn2IEoOA",
           "duration_seconds": 1910,
-          "view_count": 572023,
-          "like_count": 4235
+          "view_count": 572601,
+          "like_count": 4237
         },
         {
           "id": "ak8e5S9R1Qo",
@@ -442,7 +454,7 @@
           "url": "https://www.youtube.com/watch?v=ak8e5S9R1Qo",
           "embed_url": "https://www.youtube.com/embed/ak8e5S9R1Qo",
           "duration_seconds": 2162,
-          "view_count": 330415,
+          "view_count": 330484,
           "like_count": 2351
         },
         {
@@ -454,8 +466,8 @@
           "url": "https://www.youtube.com/watch?v=6tjGKAlczHs",
           "embed_url": "https://www.youtube.com/embed/6tjGKAlczHs",
           "duration_seconds": 1593,
-          "view_count": 358104,
-          "like_count": 3448
+          "view_count": 358165,
+          "like_count": 3449
         },
         {
           "id": "mgyLzBv1P90",
@@ -466,8 +478,8 @@
           "url": "https://www.youtube.com/watch?v=mgyLzBv1P90",
           "embed_url": "https://www.youtube.com/embed/mgyLzBv1P90",
           "duration_seconds": 1858,
-          "view_count": 262455,
-          "like_count": 2107
+          "view_count": 262466,
+          "like_count": 2108
         },
         {
           "id": "d9-0yv1eIHw",
@@ -478,8 +490,8 @@
           "url": "https://www.youtube.com/watch?v=d9-0yv1eIHw",
           "embed_url": "https://www.youtube.com/embed/d9-0yv1eIHw",
           "duration_seconds": 1830,
-          "view_count": 687854,
-          "like_count": 5869
+          "view_count": 687954,
+          "like_count": 5870
         },
         {
           "id": "IVYL3LU_rDs",
@@ -490,7 +502,7 @@
           "url": "https://www.youtube.com/watch?v=IVYL3LU_rDs",
           "embed_url": "https://www.youtube.com/embed/IVYL3LU_rDs",
           "duration_seconds": 1812,
-          "view_count": 816775,
+          "view_count": 816838,
           "like_count": 5552
         },
         {
@@ -502,7 +514,7 @@
           "url": "https://www.youtube.com/watch?v=y1XZcvQ23z4",
           "embed_url": "https://www.youtube.com/embed/y1XZcvQ23z4",
           "duration_seconds": 2097,
-          "view_count": 387221,
+          "view_count": 387235,
           "like_count": 2303
         },
         {
@@ -514,7 +526,7 @@
           "url": "https://www.youtube.com/watch?v=280QV9d-RvM",
           "embed_url": "https://www.youtube.com/embed/280QV9d-RvM",
           "duration_seconds": 1583,
-          "view_count": 470982,
+          "view_count": 470992,
           "like_count": 3252
         },
         {
@@ -526,7 +538,7 @@
           "url": "https://www.youtube.com/watch?v=jOiDh9ksDgI",
           "embed_url": "https://www.youtube.com/embed/jOiDh9ksDgI",
           "duration_seconds": 1669,
-          "view_count": 688040,
+          "view_count": 688053,
           "like_count": 4515
         },
         {
@@ -538,7 +550,7 @@
           "url": "https://www.youtube.com/watch?v=ffQ5es_xiWY",
           "embed_url": "https://www.youtube.com/embed/ffQ5es_xiWY",
           "duration_seconds": 1344,
-          "view_count": 295970,
+          "view_count": 295975,
           "like_count": 2182
         },
         {
@@ -550,8 +562,8 @@
           "url": "https://www.youtube.com/watch?v=r1foKjp5bno",
           "embed_url": "https://www.youtube.com/embed/r1foKjp5bno",
           "duration_seconds": 1613,
-          "view_count": 404155,
-          "like_count": 3306
+          "view_count": 404159,
+          "like_count": 3307
         },
         {
           "id": "wx82fbjMYAw",
@@ -562,8 +574,8 @@
           "url": "https://www.youtube.com/watch?v=wx82fbjMYAw",
           "embed_url": "https://www.youtube.com/embed/wx82fbjMYAw",
           "duration_seconds": 1708,
-          "view_count": 491010,
-          "like_count": 5782
+          "view_count": 491041,
+          "like_count": 5783
         },
         {
           "id": "tRBsPI6OHvM",
@@ -574,8 +586,8 @@
           "url": "https://www.youtube.com/watch?v=tRBsPI6OHvM",
           "embed_url": "https://www.youtube.com/embed/tRBsPI6OHvM",
           "duration_seconds": 1468,
-          "view_count": 299228,
-          "like_count": 2776
+          "view_count": 299244,
+          "like_count": 2775
         },
         {
           "id": "WDSwyu53iZE",
@@ -586,8 +598,8 @@
           "url": "https://www.youtube.com/watch?v=WDSwyu53iZE",
           "embed_url": "https://www.youtube.com/embed/WDSwyu53iZE",
           "duration_seconds": 1547,
-          "view_count": 891494,
-          "like_count": 7619
+          "view_count": 891521,
+          "like_count": 7618
         },
         {
           "id": "BUbEBE5RkIU",
@@ -598,7 +610,7 @@
           "url": "https://www.youtube.com/watch?v=BUbEBE5RkIU",
           "embed_url": "https://www.youtube.com/embed/BUbEBE5RkIU",
           "duration_seconds": 1674,
-          "view_count": 767408,
+          "view_count": 767411,
           "like_count": 6714
         },
         {
@@ -610,7 +622,7 @@
           "url": "https://www.youtube.com/watch?v=Y2wdtKHg-kc",
           "embed_url": "https://www.youtube.com/embed/Y2wdtKHg-kc",
           "duration_seconds": 1827,
-          "view_count": 307124,
+          "view_count": 307130,
           "like_count": 2459
         },
         {
@@ -622,7 +634,7 @@
           "url": "https://www.youtube.com/watch?v=H7QIMPtlx-k",
           "embed_url": "https://www.youtube.com/embed/H7QIMPtlx-k",
           "duration_seconds": 809,
-          "view_count": 248454,
+          "view_count": 248473,
           "like_count": 1632
         },
         {
@@ -634,7 +646,7 @@
           "url": "https://www.youtube.com/watch?v=kvk_TRbqQtI",
           "embed_url": "https://www.youtube.com/embed/kvk_TRbqQtI",
           "duration_seconds": 1628,
-          "view_count": 589576,
+          "view_count": 589591,
           "like_count": 4571
         },
         {
@@ -646,8 +658,8 @@
           "url": "https://www.youtube.com/watch?v=PKLzSouO-Lo",
           "embed_url": "https://www.youtube.com/embed/PKLzSouO-Lo",
           "duration_seconds": 1668,
-          "view_count": 448628,
-          "like_count": 3499
+          "view_count": 448653,
+          "like_count": 3500
         },
         {
           "id": "Oi1FSooVJ-M",
@@ -658,7 +670,7 @@
           "url": "https://www.youtube.com/watch?v=Oi1FSooVJ-M",
           "embed_url": "https://www.youtube.com/embed/Oi1FSooVJ-M",
           "duration_seconds": 2902,
-          "view_count": 552067,
+          "view_count": 552072,
           "like_count": 3334
         },
         {
@@ -670,8 +682,8 @@
           "url": "https://www.youtube.com/watch?v=uV8ea0IJn-E",
           "embed_url": "https://www.youtube.com/embed/uV8ea0IJn-E",
           "duration_seconds": 1635,
-          "view_count": 669208,
-          "like_count": 4529
+          "view_count": 669530,
+          "like_count": 4530
         },
         {
           "id": "lGTpfbXEejY",
@@ -682,8 +694,8 @@
           "url": "https://www.youtube.com/watch?v=lGTpfbXEejY",
           "embed_url": "https://www.youtube.com/embed/lGTpfbXEejY",
           "duration_seconds": 1708,
-          "view_count": 537296,
-          "like_count": 3805
+          "view_count": 537381,
+          "like_count": 3806
         },
         {
           "id": "sN6kElkp0wA",
@@ -694,7 +706,7 @@
           "url": "https://www.youtube.com/watch?v=sN6kElkp0wA",
           "embed_url": "https://www.youtube.com/embed/sN6kElkp0wA",
           "duration_seconds": 613,
-          "view_count": 238084,
+          "view_count": 238086,
           "like_count": 1716
         },
         {
@@ -706,7 +718,7 @@
           "url": "https://www.youtube.com/watch?v=eBGh3wo7db4",
           "embed_url": "https://www.youtube.com/embed/eBGh3wo7db4",
           "duration_seconds": 1271,
-          "view_count": 223305,
+          "view_count": 223308,
           "like_count": 1833
         },
         {
@@ -718,8 +730,8 @@
           "url": "https://www.youtube.com/watch?v=WeuOL97cxPw",
           "embed_url": "https://www.youtube.com/embed/WeuOL97cxPw",
           "duration_seconds": 1837,
-          "view_count": 789880,
-          "like_count": 4314
+          "view_count": 790018,
+          "like_count": 4315
         },
         {
           "id": "dVa6B301TLE",
@@ -730,7 +742,7 @@
           "url": "https://www.youtube.com/watch?v=dVa6B301TLE",
           "embed_url": "https://www.youtube.com/embed/dVa6B301TLE",
           "duration_seconds": 1477,
-          "view_count": 579459,
+          "view_count": 579828,
           "like_count": 3844
         },
         {
@@ -742,7 +754,7 @@
           "url": "https://www.youtube.com/watch?v=7SbmS8vWehE",
           "embed_url": "https://www.youtube.com/embed/7SbmS8vWehE",
           "duration_seconds": 1561,
-          "view_count": 692822,
+          "view_count": 692833,
           "like_count": 5849
         }
       ]
@@ -754,16 +766,52 @@
       "lang": "cn",
       "videos": [
         {
+          "id": "p0gJzXBKv70",
+          "title": "党校？奶厂？天津港？ 金正恩这趟看了啥？ 【金正恩访华高清纪录片】｜新闻特写20261205",
+          "description": "1. YouTube 会员平台\n成为本频道的会员，即可尊享专属福利，提前观看节目，直播，专属会员节目。\n点击链接了解详情并加入：https://www.youtube.com/channel/UCBKDRq35-L8xev4O7ZqBeLg/join\n \n2. Patreon 会员平台\n在 Patreon 中加入「王局」会员，您不仅可以观看会员专属视频，直播，更能参与会员社群互动，更贴心的是，Pa",
+          "thumbnail": "https://i.ytimg.com/vi/p0gJzXBKv70/maxresdefault.jpg",
+          "published_at": "2026-12-05T09:24:33Z",
+          "url": "https://www.youtube.com/watch?v=p0gJzXBKv70",
+          "embed_url": "https://www.youtube.com/embed/p0gJzXBKv70",
+          "duration_seconds": 2447,
+          "view_count": 84419,
+          "like_count": 534
+        },
+        {
+          "id": "hqUi9GCWBrg",
+          "title": "徐宗懋影像集（上）",
+          "description": "1. YouTube 会员平台\n成为本频道的会员，即可尊享专属福利，提前观看节目，直播，专属会员节目。\n点击链接了解详情并加入：https://www.youtube.com/channel/UCBKDRq35-L8xev4O7ZqBeLg/join\n \n2. Patreon 会员平台\n在 Patreon 中加入「王局」会员，您不仅可以观看会员专属视频，直播，更能参与会员社群互动，更贴心的是，Pa",
+          "thumbnail": "https://i.ytimg.com/vi/hqUi9GCWBrg/maxresdefault.jpg",
+          "published_at": "2026-12-05T02:31:40Z",
+          "url": "https://www.youtube.com/watch?v=hqUi9GCWBrg",
+          "embed_url": "https://www.youtube.com/embed/hqUi9GCWBrg",
+          "duration_seconds": 607,
+          "view_count": 87180,
+          "like_count": 659
+        },
+        {
+          "id": "2U_D4Apwy4o",
+          "title": "专访徐宗懋（上）公开版｜局面访谈20261205",
+          "description": "1. YouTube 会员平台\n成为本频道的会员，即可尊享专属福利，提前观看节目，直播，专属会员节目。\n点击链接了解详情并加入：https://www.youtube.com/channel/UCBKDRq35-L8xev4O7ZqBeLg/join\n \n2. Patreon 会员平台\n在 Patreon 中加入「王局」会员，您不仅可以观看会员专属视频，直播，更能参与会员社群互动，更贴心的是，Pa",
+          "thumbnail": "https://i.ytimg.com/vi/2U_D4Apwy4o/maxresdefault.jpg",
+          "published_at": "2026-12-05T01:00:31Z",
+          "url": "https://www.youtube.com/watch?v=2U_D4Apwy4o",
+          "embed_url": "https://www.youtube.com/embed/2U_D4Apwy4o",
+          "duration_seconds": 5091,
+          "view_count": 175118,
+          "like_count": 1855
+        },
+        {
           "id": "FhLlntc7Amo",
-          "title": "中共最高领袖的接班人危机：毛泽东五年布局，为何逃不过怀仁堂政变与邓小平逼宫？【新闻大写】",
+          "title": "邓小平的夺权之路：被打倒两次，他是怎样一步步搞掉华国锋的？【新闻大写】",
           "description": "毛泽东咽气才27天，他亲手挑的接班人华国锋就抓了江青；不到五年，灵床前手挽手合影的八个人，一个都没剩下。\n\n1971年林彪出事以后，毛泽东花了五年给自己安排身后事：强的接班人不敢立，弱的又怕守不住，最后他挑了自认“政治水平不高”的华国锋，把名分给华国锋，把兵拆给汪东兴、陈锡联，把报纸留给四人帮，让几拨人互相牵制，一起守住文革。这套安排靠的是他本人一句话算数，他一走，就没有一个大家都认的地方能评理了",
           "thumbnail": "https://i.ytimg.com/vi/FhLlntc7Amo/maxresdefault.jpg",
           "published_at": "2026-12-04T12:00:23Z",
           "url": "https://www.youtube.com/watch?v=FhLlntc7Amo",
           "embed_url": "https://www.youtube.com/embed/FhLlntc7Amo",
           "duration_seconds": 3233,
-          "view_count": 192699,
-          "like_count": 3344
+          "view_count": 312754,
+          "like_count": 4244
         },
         {
           "id": "Nn3pegOW9Zk",
@@ -774,8 +822,8 @@
           "url": "https://www.youtube.com/watch?v=Nn3pegOW9Zk",
           "embed_url": "https://www.youtube.com/embed/Nn3pegOW9Zk",
           "duration_seconds": 11471,
-          "view_count": 188373,
-          "like_count": 1141
+          "view_count": 225904,
+          "like_count": 1341
         },
         {
           "id": "P3QITEHALkU",
@@ -786,8 +834,8 @@
           "url": "https://www.youtube.com/watch?v=P3QITEHALkU",
           "embed_url": "https://www.youtube.com/embed/P3QITEHALkU",
           "duration_seconds": 571,
-          "view_count": 199194,
-          "like_count": 621
+          "view_count": 224263,
+          "like_count": 671
         },
         {
           "id": "8JGQsXoCb0s",
@@ -798,8 +846,8 @@
           "url": "https://www.youtube.com/watch?v=8JGQsXoCb0s",
           "embed_url": "https://www.youtube.com/embed/8JGQsXoCb0s",
           "duration_seconds": 1691,
-          "view_count": 819693,
-          "like_count": 5312
+          "view_count": 838915,
+          "like_count": 5385
         },
         {
           "id": "7XaYllWb6Mc",
@@ -810,8 +858,8 @@
           "url": "https://www.youtube.com/watch?v=7XaYllWb6Mc",
           "embed_url": "https://www.youtube.com/embed/7XaYllWb6Mc",
           "duration_seconds": 443,
-          "view_count": 364841,
-          "like_count": 1015
+          "view_count": 369103,
+          "like_count": 1020
         },
         {
           "id": "iNmKAhBRhQA",
@@ -822,8 +870,8 @@
           "url": "https://www.youtube.com/watch?v=iNmKAhBRhQA",
           "embed_url": "https://www.youtube.com/embed/iNmKAhBRhQA",
           "duration_seconds": 2163,
-          "view_count": 1473404,
-          "like_count": 9767
+          "view_count": 1506492,
+          "like_count": 9893
         },
         {
           "id": "xSzizG0_LRY",
@@ -834,8 +882,8 @@
           "url": "https://www.youtube.com/watch?v=xSzizG0_LRY",
           "embed_url": "https://www.youtube.com/embed/xSzizG0_LRY",
           "duration_seconds": 8901,
-          "view_count": 258775,
-          "like_count": 1264
+          "view_count": 260248,
+          "like_count": 1268
         },
         {
           "id": "Sv70UbKlBAI",
@@ -846,8 +894,8 @@
           "url": "https://www.youtube.com/watch?v=Sv70UbKlBAI",
           "embed_url": "https://www.youtube.com/embed/Sv70UbKlBAI",
           "duration_seconds": 11107,
-          "view_count": 343909,
-          "like_count": 1579
+          "view_count": 344278,
+          "like_count": 1580
         },
         {
           "id": "_0uEYnd1Tl4",
@@ -858,8 +906,8 @@
           "url": "https://www.youtube.com/watch?v=_0uEYnd1Tl4",
           "embed_url": "https://www.youtube.com/embed/_0uEYnd1Tl4",
           "duration_seconds": 2901,
-          "view_count": 980856,
-          "like_count": 6987
+          "view_count": 990866,
+          "like_count": 7030
         },
         {
           "id": "8fZnglNYgD8",
@@ -870,20 +918,8 @@
           "url": "https://www.youtube.com/watch?v=8fZnglNYgD8",
           "embed_url": "https://www.youtube.com/embed/8fZnglNYgD8",
           "duration_seconds": 1867,
-          "view_count": 890270,
-          "like_count": 3178
-        },
-        {
-          "id": "Qo68I0Jo69c",
-          "title": "陈吉宁落马分析！｜马兴瑞｜何卫东｜张又侠｜陈希｜李显龙｜李在明｜郑丽文｜王局拍案20261125",
-          "description": "1. YouTube 会员平台\n成为本频道的会员，即可尊享专属福利，提前观看节目，直播，专属会员节目。\n点击链接了解详情并加入：https://www.youtube.com/channel/UCBKDRq35-L8xev4O7ZqBeLg/join\n \n2. Patreon 会员平台\n在 Patreon 中加入「王局」会员，您不仅可以观看会员专属视频，直播，更能参与会员社群互动，更贴心的是，Pa",
-          "thumbnail": "https://i.ytimg.com/vi/Qo68I0Jo69c/maxresdefault.jpg",
-          "published_at": "2026-11-25T12:00:09Z",
-          "url": "https://www.youtube.com/watch?v=Qo68I0Jo69c",
-          "embed_url": "https://www.youtube.com/embed/Qo68I0Jo69c",
-          "duration_seconds": 2258,
-          "view_count": 3097134,
-          "like_count": 10649
+          "view_count": 893601,
+          "like_count": 3186
         }
       ]
     },
@@ -902,8 +938,8 @@
           "url": "https://www.youtube.com/watch?v=4zRUAiJtv-Q",
           "embed_url": "https://www.youtube.com/embed/4zRUAiJtv-Q",
           "duration_seconds": 3517,
-          "view_count": 1285523,
-          "like_count": 11925
+          "view_count": 1295266,
+          "like_count": 11968
         },
         {
           "id": "Q6K95r2rdfA",
@@ -914,8 +950,8 @@
           "url": "https://www.youtube.com/watch?v=Q6K95r2rdfA",
           "embed_url": "https://www.youtube.com/embed/Q6K95r2rdfA",
           "duration_seconds": 3556,
-          "view_count": 2150958,
-          "like_count": 21229
+          "view_count": 2153323,
+          "like_count": 21244
         },
         {
           "id": "cJ1j9qe3Z_E",
@@ -926,8 +962,8 @@
           "url": "https://www.youtube.com/watch?v=cJ1j9qe3Z_E",
           "embed_url": "https://www.youtube.com/embed/cJ1j9qe3Z_E",
           "duration_seconds": 1711,
-          "view_count": 766384,
-          "like_count": 5027
+          "view_count": 766943,
+          "like_count": 5031
         },
         {
           "id": "e_oqtdd9DUM",
@@ -938,8 +974,8 @@
           "url": "https://www.youtube.com/watch?v=e_oqtdd9DUM",
           "embed_url": "https://www.youtube.com/embed/e_oqtdd9DUM",
           "duration_seconds": 2075,
-          "view_count": 1350327,
-          "like_count": 8533
+          "view_count": 1351169,
+          "like_count": 8537
         },
         {
           "id": "sn2qfuxTNG4",
@@ -950,8 +986,8 @@
           "url": "https://www.youtube.com/watch?v=sn2qfuxTNG4",
           "embed_url": "https://www.youtube.com/embed/sn2qfuxTNG4",
           "duration_seconds": 2946,
-          "view_count": 1719227,
-          "like_count": 16172
+          "view_count": 1720152,
+          "like_count": 16179
         },
         {
           "id": "nNcJxOd8T9o",
@@ -962,8 +998,8 @@
           "url": "https://www.youtube.com/watch?v=nNcJxOd8T9o",
           "embed_url": "https://www.youtube.com/embed/nNcJxOd8T9o",
           "duration_seconds": 3577,
-          "view_count": 1542897,
-          "like_count": 19127
+          "view_count": 1547969,
+          "like_count": 19163
         },
         {
           "id": "XWNzmYt09pQ",
@@ -974,7 +1010,7 @@
           "url": "https://www.youtube.com/watch?v=XWNzmYt09pQ",
           "embed_url": "https://www.youtube.com/embed/XWNzmYt09pQ",
           "duration_seconds": 1679,
-          "view_count": 888123,
+          "view_count": 889135,
           "like_count": 8842
         },
         {
@@ -986,8 +1022,8 @@
           "url": "https://www.youtube.com/watch?v=MnYREEJgqtE",
           "embed_url": "https://www.youtube.com/embed/MnYREEJgqtE",
           "duration_seconds": 2424,
-          "view_count": 1989527,
-          "like_count": 9248
+          "view_count": 1991303,
+          "like_count": 9255
         },
         {
           "id": "gZ7z5oIOT1s",
@@ -998,8 +1034,8 @@
           "url": "https://www.youtube.com/watch?v=gZ7z5oIOT1s",
           "embed_url": "https://www.youtube.com/embed/gZ7z5oIOT1s",
           "duration_seconds": 2119,
-          "view_count": 1711385,
-          "like_count": 10155
+          "view_count": 1712579,
+          "like_count": 10159
         },
         {
           "id": "Fh5HeQN5kI8",
@@ -1010,8 +1046,8 @@
           "url": "https://www.youtube.com/watch?v=Fh5HeQN5kI8",
           "embed_url": "https://www.youtube.com/embed/Fh5HeQN5kI8",
           "duration_seconds": 2888,
-          "view_count": 1521214,
-          "like_count": 16692
+          "view_count": 1521806,
+          "like_count": 16698
         },
         {
           "id": "Mros72lMndo",
@@ -1022,8 +1058,8 @@
           "url": "https://www.youtube.com/watch?v=Mros72lMndo",
           "embed_url": "https://www.youtube.com/embed/Mros72lMndo",
           "duration_seconds": 3011,
-          "view_count": 1763979,
-          "like_count": 20667
+          "view_count": 1764991,
+          "like_count": 20673
         },
         {
           "id": "e7_24mA5X8g",
@@ -1034,8 +1070,8 @@
           "url": "https://www.youtube.com/watch?v=e7_24mA5X8g",
           "embed_url": "https://www.youtube.com/embed/e7_24mA5X8g",
           "duration_seconds": 2647,
-          "view_count": 955576,
-          "like_count": 13241
+          "view_count": 955973,
+          "like_count": 13243
         },
         {
           "id": "C0S2jasfCQM",
@@ -1046,8 +1082,8 @@
           "url": "https://www.youtube.com/watch?v=C0S2jasfCQM",
           "embed_url": "https://www.youtube.com/embed/C0S2jasfCQM",
           "duration_seconds": 3168,
-          "view_count": 677142,
-          "like_count": 10789
+          "view_count": 677496,
+          "like_count": 10792
         },
         {
           "id": "riR6jjSLJNA",
@@ -1058,8 +1094,8 @@
           "url": "https://www.youtube.com/watch?v=riR6jjSLJNA",
           "embed_url": "https://www.youtube.com/embed/riR6jjSLJNA",
           "duration_seconds": 2135,
-          "view_count": 1803539,
-          "like_count": 27247
+          "view_count": 1803878,
+          "like_count": 27249
         },
         {
           "id": "RmpTm4KRWAk",
@@ -1070,8 +1106,8 @@
           "url": "https://www.youtube.com/watch?v=RmpTm4KRWAk",
           "embed_url": "https://www.youtube.com/embed/RmpTm4KRWAk",
           "duration_seconds": 2553,
-          "view_count": 1666426,
-          "like_count": 18364
+          "view_count": 1668394,
+          "like_count": 18375
         },
         {
           "id": "IIx7FnynXJE",
@@ -1082,8 +1118,8 @@
           "url": "https://www.youtube.com/watch?v=IIx7FnynXJE",
           "embed_url": "https://www.youtube.com/embed/IIx7FnynXJE",
           "duration_seconds": 7527,
-          "view_count": 2234070,
-          "like_count": 13343
+          "view_count": 2236340,
+          "like_count": 13353
         },
         {
           "id": "ga4F9-q3k-k",
@@ -1094,8 +1130,8 @@
           "url": "https://www.youtube.com/watch?v=ga4F9-q3k-k",
           "embed_url": "https://www.youtube.com/embed/ga4F9-q3k-k",
           "duration_seconds": 1032,
-          "view_count": 1594668,
-          "like_count": 14257
+          "view_count": 1597562,
+          "like_count": 14265
         },
         {
           "id": "q8FZ7zN-qes",
@@ -1106,8 +1142,8 @@
           "url": "https://www.youtube.com/watch?v=q8FZ7zN-qes",
           "embed_url": "https://www.youtube.com/embed/q8FZ7zN-qes",
           "duration_seconds": 3882,
-          "view_count": 1517871,
-          "like_count": 19899
+          "view_count": 1518178,
+          "like_count": 19901
         },
         {
           "id": "mxSLV51QhDw",
@@ -1118,8 +1154,8 @@
           "url": "https://www.youtube.com/watch?v=mxSLV51QhDw",
           "embed_url": "https://www.youtube.com/embed/mxSLV51QhDw",
           "duration_seconds": 3759,
-          "view_count": 3448981,
-          "like_count": 19716
+          "view_count": 3450391,
+          "like_count": 19718
         },
         {
           "id": "fovmRJVb83g",
@@ -1130,8 +1166,8 @@
           "url": "https://www.youtube.com/watch?v=fovmRJVb83g",
           "embed_url": "https://www.youtube.com/embed/fovmRJVb83g",
           "duration_seconds": 3799,
-          "view_count": 902252,
-          "like_count": 13854
+          "view_count": 902380,
+          "like_count": 13853
         },
         {
           "id": "Bxwx9D8NyeA",
@@ -1142,8 +1178,8 @@
           "url": "https://www.youtube.com/watch?v=Bxwx9D8NyeA",
           "embed_url": "https://www.youtube.com/embed/Bxwx9D8NyeA",
           "duration_seconds": 3461,
-          "view_count": 1518494,
-          "like_count": 29411
+          "view_count": 1519346,
+          "like_count": 29416
         },
         {
           "id": "FQtcnW939Ck",
@@ -1154,7 +1190,7 @@
           "url": "https://www.youtube.com/watch?v=FQtcnW939Ck",
           "embed_url": "https://www.youtube.com/embed/FQtcnW939Ck",
           "duration_seconds": 2203,
-          "view_count": 1686065,
+          "view_count": 1686451,
           "like_count": 29941
         },
         {
@@ -1166,8 +1202,8 @@
           "url": "https://www.youtube.com/watch?v=_cekUfCopMs",
           "embed_url": "https://www.youtube.com/embed/_cekUfCopMs",
           "duration_seconds": 2898,
-          "view_count": 2738479,
-          "like_count": 44414
+          "view_count": 2739875,
+          "like_count": 44424
         },
         {
           "id": "Db17u8E1t0g",
@@ -1178,7 +1214,7 @@
           "url": "https://www.youtube.com/watch?v=Db17u8E1t0g",
           "embed_url": "https://www.youtube.com/embed/Db17u8E1t0g",
           "duration_seconds": 3198,
-          "view_count": 1547168,
+          "view_count": 1547359,
           "like_count": 28957
         },
         {
@@ -1190,8 +1226,8 @@
           "url": "https://www.youtube.com/watch?v=AhhQ3e8Re1k",
           "embed_url": "https://www.youtube.com/embed/AhhQ3e8Re1k",
           "duration_seconds": 3118,
-          "view_count": 1839271,
-          "like_count": 32132
+          "view_count": 1839536,
+          "like_count": 32137
         },
         {
           "id": "syKWPralGKQ",
@@ -1202,8 +1238,8 @@
           "url": "https://www.youtube.com/watch?v=syKWPralGKQ",
           "embed_url": "https://www.youtube.com/embed/syKWPralGKQ",
           "duration_seconds": 2642,
-          "view_count": 3648330,
-          "like_count": 45496
+          "view_count": 3648886,
+          "like_count": 45500
         },
         {
           "id": "9DVqqctc0qk",
@@ -1214,8 +1250,8 @@
           "url": "https://www.youtube.com/watch?v=9DVqqctc0qk",
           "embed_url": "https://www.youtube.com/embed/9DVqqctc0qk",
           "duration_seconds": 3557,
-          "view_count": 1190991,
-          "like_count": 12377
+          "view_count": 1191386,
+          "like_count": 12381
         },
         {
           "id": "dGA16idg4lg",
@@ -1226,8 +1262,8 @@
           "url": "https://www.youtube.com/watch?v=dGA16idg4lg",
           "embed_url": "https://www.youtube.com/embed/dGA16idg4lg",
           "duration_seconds": 3951,
-          "view_count": 3066595,
-          "like_count": 26362
+          "view_count": 3068002,
+          "like_count": 26368
         },
         {
           "id": "rfEXbAuzKPk",
@@ -1238,8 +1274,8 @@
           "url": "https://www.youtube.com/watch?v=rfEXbAuzKPk",
           "embed_url": "https://www.youtube.com/embed/rfEXbAuzKPk",
           "duration_seconds": 3338,
-          "view_count": 5749613,
-          "like_count": 60456
+          "view_count": 5751200,
+          "like_count": 60463
         },
         {
           "id": "puMZRacbg8w",
@@ -1250,7 +1286,7 @@
           "url": "https://www.youtube.com/watch?v=puMZRacbg8w",
           "embed_url": "https://www.youtube.com/embed/puMZRacbg8w",
           "duration_seconds": 1842,
-          "view_count": 415765,
+          "view_count": 415867,
           "like_count": 8262
         }
       ]
@@ -1270,8 +1306,8 @@
           "url": "https://www.youtube.com/watch?v=JhkABfiVWgU",
           "embed_url": "https://www.youtube.com/embed/JhkABfiVWgU",
           "duration_seconds": 1822,
-          "view_count": 475083,
-          "like_count": 3058
+          "view_count": 487544,
+          "like_count": 3099
         },
         {
           "id": "7vFfgX7IIdA",
@@ -1282,8 +1318,8 @@
           "url": "https://www.youtube.com/watch?v=7vFfgX7IIdA",
           "embed_url": "https://www.youtube.com/embed/7vFfgX7IIdA",
           "duration_seconds": 1530,
-          "view_count": 641023,
-          "like_count": 3735
+          "view_count": 646029,
+          "like_count": 3748
         },
         {
           "id": "1wnTJhYY1yQ",
@@ -1294,8 +1330,8 @@
           "url": "https://www.youtube.com/watch?v=1wnTJhYY1yQ",
           "embed_url": "https://www.youtube.com/embed/1wnTJhYY1yQ",
           "duration_seconds": 323,
-          "view_count": 135350,
-          "like_count": 1244
+          "view_count": 135748,
+          "like_count": 1245
         },
         {
           "id": "mU6fgaDHtZk",
@@ -1306,8 +1342,8 @@
           "url": "https://www.youtube.com/watch?v=mU6fgaDHtZk",
           "embed_url": "https://www.youtube.com/embed/mU6fgaDHtZk",
           "duration_seconds": 1131,
-          "view_count": 304082,
-          "like_count": 2685
+          "view_count": 304992,
+          "like_count": 2690
         },
         {
           "id": "FMIZqssUhts",
@@ -1318,8 +1354,8 @@
           "url": "https://www.youtube.com/watch?v=FMIZqssUhts",
           "embed_url": "https://www.youtube.com/embed/FMIZqssUhts",
           "duration_seconds": 1169,
-          "view_count": 260886,
-          "like_count": 2564
+          "view_count": 261180,
+          "like_count": 2562
         },
         {
           "id": "_edHY3JhY_M",
@@ -1330,8 +1366,8 @@
           "url": "https://www.youtube.com/watch?v=_edHY3JhY_M",
           "embed_url": "https://www.youtube.com/embed/_edHY3JhY_M",
           "duration_seconds": 1395,
-          "view_count": 440255,
-          "like_count": 5210
+          "view_count": 440701,
+          "like_count": 5212
         },
         {
           "id": "ub9h2ORlH6E",
@@ -1342,8 +1378,8 @@
           "url": "https://www.youtube.com/watch?v=ub9h2ORlH6E",
           "embed_url": "https://www.youtube.com/embed/ub9h2ORlH6E",
           "duration_seconds": 1464,
-          "view_count": 528287,
-          "like_count": 4412
+          "view_count": 529141,
+          "like_count": 4417
         },
         {
           "id": "VX7DxsapcCI",
@@ -1354,8 +1390,8 @@
           "url": "https://www.youtube.com/watch?v=VX7DxsapcCI",
           "embed_url": "https://www.youtube.com/embed/VX7DxsapcCI",
           "duration_seconds": 1773,
-          "view_count": 174137,
-          "like_count": 1732
+          "view_count": 174273,
+          "like_count": 1734
         },
         {
           "id": "Yh9UPTb1mvw",
@@ -1366,8 +1402,8 @@
           "url": "https://www.youtube.com/watch?v=Yh9UPTb1mvw",
           "embed_url": "https://www.youtube.com/embed/Yh9UPTb1mvw",
           "duration_seconds": 1780,
-          "view_count": 323739,
-          "like_count": 4830
+          "view_count": 323985,
+          "like_count": 4832
         },
         {
           "id": "dEX-k9Dn-Ls",
@@ -1378,8 +1414,8 @@
           "url": "https://www.youtube.com/watch?v=dEX-k9Dn-Ls",
           "embed_url": "https://www.youtube.com/embed/dEX-k9Dn-Ls",
           "duration_seconds": 1311,
-          "view_count": 510140,
-          "like_count": 5350
+          "view_count": 510467,
+          "like_count": 5354
         },
         {
           "id": "3VyBUQCyrxM",
@@ -1390,8 +1426,8 @@
           "url": "https://www.youtube.com/watch?v=3VyBUQCyrxM",
           "embed_url": "https://www.youtube.com/embed/3VyBUQCyrxM",
           "duration_seconds": 1387,
-          "view_count": 397295,
-          "like_count": 3385
+          "view_count": 397429,
+          "like_count": 3386
         },
         {
           "id": "AyR9R7GUa_E",
@@ -1402,8 +1438,8 @@
           "url": "https://www.youtube.com/watch?v=AyR9R7GUa_E",
           "embed_url": "https://www.youtube.com/embed/AyR9R7GUa_E",
           "duration_seconds": 1139,
-          "view_count": 549604,
-          "like_count": 7637
+          "view_count": 550529,
+          "like_count": 7649
         },
         {
           "id": "M9U_9u3GiRo",
@@ -1414,8 +1450,8 @@
           "url": "https://www.youtube.com/watch?v=M9U_9u3GiRo",
           "embed_url": "https://www.youtube.com/embed/M9U_9u3GiRo",
           "duration_seconds": 613,
-          "view_count": 417406,
-          "like_count": 2968
+          "view_count": 417530,
+          "like_count": 2969
         },
         {
           "id": "-YRbha4hqHw",
@@ -1426,8 +1462,8 @@
           "url": "https://www.youtube.com/watch?v=-YRbha4hqHw",
           "embed_url": "https://www.youtube.com/embed/-YRbha4hqHw",
           "duration_seconds": 1228,
-          "view_count": 386809,
-          "like_count": 3466
+          "view_count": 386999,
+          "like_count": 3468
         },
         {
           "id": "juSjWoo-q6s",
@@ -1438,8 +1474,8 @@
           "url": "https://www.youtube.com/watch?v=juSjWoo-q6s",
           "embed_url": "https://www.youtube.com/embed/juSjWoo-q6s",
           "duration_seconds": 1397,
-          "view_count": 721671,
-          "like_count": 10028
+          "view_count": 721804,
+          "like_count": 10031
         },
         {
           "id": "IORzYk7m4Lg",
@@ -1450,8 +1486,8 @@
           "url": "https://www.youtube.com/watch?v=IORzYk7m4Lg",
           "embed_url": "https://www.youtube.com/embed/IORzYk7m4Lg",
           "duration_seconds": 1221,
-          "view_count": 438465,
-          "like_count": 3297
+          "view_count": 438521,
+          "like_count": 3298
         },
         {
           "id": "TuK6oX9BhtQ",
@@ -1462,8 +1498,8 @@
           "url": "https://www.youtube.com/watch?v=TuK6oX9BhtQ",
           "embed_url": "https://www.youtube.com/embed/TuK6oX9BhtQ",
           "duration_seconds": 1222,
-          "view_count": 1420191,
-          "like_count": 20328
+          "view_count": 1420562,
+          "like_count": 20329
         },
         {
           "id": "mUGX7ggMcIU",
@@ -1474,8 +1510,8 @@
           "url": "https://www.youtube.com/watch?v=mUGX7ggMcIU",
           "embed_url": "https://www.youtube.com/embed/mUGX7ggMcIU",
           "duration_seconds": 1041,
-          "view_count": 363090,
-          "like_count": 3734
+          "view_count": 363278,
+          "like_count": 3735
         },
         {
           "id": "Chhd-9Y18EE",
@@ -1486,7 +1522,7 @@
           "url": "https://www.youtube.com/watch?v=Chhd-9Y18EE",
           "embed_url": "https://www.youtube.com/embed/Chhd-9Y18EE",
           "duration_seconds": 1034,
-          "view_count": 273698,
+          "view_count": 273751,
           "like_count": 2039
         },
         {
@@ -1498,8 +1534,8 @@
           "url": "https://www.youtube.com/watch?v=W8WFDiwRy78",
           "embed_url": "https://www.youtube.com/embed/W8WFDiwRy78",
           "duration_seconds": 1195,
-          "view_count": 413491,
-          "like_count": 2443
+          "view_count": 413750,
+          "like_count": 2444
         },
         {
           "id": "l8X-uIH9D-A",
@@ -1510,8 +1546,8 @@
           "url": "https://www.youtube.com/watch?v=l8X-uIH9D-A",
           "embed_url": "https://www.youtube.com/embed/l8X-uIH9D-A",
           "duration_seconds": 1767,
-          "view_count": 457230,
-          "like_count": 4436
+          "view_count": 457334,
+          "like_count": 4438
         },
         {
           "id": "F8L_MIYeNbw",
@@ -1522,8 +1558,8 @@
           "url": "https://www.youtube.com/watch?v=F8L_MIYeNbw",
           "embed_url": "https://www.youtube.com/embed/F8L_MIYeNbw",
           "duration_seconds": 1190,
-          "view_count": 684906,
-          "like_count": 5435
+          "view_count": 685164,
+          "like_count": 5436
         },
         {
           "id": "L9LBXl_6HOk",
@@ -1534,8 +1570,8 @@
           "url": "https://www.youtube.com/watch?v=L9LBXl_6HOk",
           "embed_url": "https://www.youtube.com/embed/L9LBXl_6HOk",
           "duration_seconds": 2219,
-          "view_count": 455916,
-          "like_count": 4066
+          "view_count": 456107,
+          "like_count": 4068
         },
         {
           "id": "LhMjcvv29yY",
@@ -1546,8 +1582,8 @@
           "url": "https://www.youtube.com/watch?v=LhMjcvv29yY",
           "embed_url": "https://www.youtube.com/embed/LhMjcvv29yY",
           "duration_seconds": 2327,
-          "view_count": 612448,
-          "like_count": 4509
+          "view_count": 612920,
+          "like_count": 4513
         },
         {
           "id": "GzPWhHbMvpU",
@@ -1558,8 +1594,8 @@
           "url": "https://www.youtube.com/watch?v=GzPWhHbMvpU",
           "embed_url": "https://www.youtube.com/embed/GzPWhHbMvpU",
           "duration_seconds": 2835,
-          "view_count": 393280,
-          "like_count": 3519
+          "view_count": 393679,
+          "like_count": 3522
         },
         {
           "id": "eIvy6aXr4-0",
@@ -1570,7 +1606,7 @@
           "url": "https://www.youtube.com/watch?v=eIvy6aXr4-0",
           "embed_url": "https://www.youtube.com/embed/eIvy6aXr4-0",
           "duration_seconds": 1035,
-          "view_count": 226652,
+          "view_count": 226743,
           "like_count": 3228
         },
         {
@@ -1582,8 +1618,8 @@
           "url": "https://www.youtube.com/watch?v=Lf8JmkrGwo4",
           "embed_url": "https://www.youtube.com/embed/Lf8JmkrGwo4",
           "duration_seconds": 2114,
-          "view_count": 255682,
-          "like_count": 3909
+          "view_count": 255877,
+          "like_count": 3913
         },
         {
           "id": "PPXEOa4H9Ww",
@@ -1594,8 +1630,8 @@
           "url": "https://www.youtube.com/watch?v=PPXEOa4H9Ww",
           "embed_url": "https://www.youtube.com/embed/PPXEOa4H9Ww",
           "duration_seconds": 1142,
-          "view_count": 586334,
-          "like_count": 7930
+          "view_count": 586692,
+          "like_count": 7938
         },
         {
           "id": "baB4Drqvtvw",
@@ -1606,8 +1642,8 @@
           "url": "https://www.youtube.com/watch?v=baB4Drqvtvw",
           "embed_url": "https://www.youtube.com/embed/baB4Drqvtvw",
           "duration_seconds": 1458,
-          "view_count": 226709,
-          "like_count": 3485
+          "view_count": 226902,
+          "like_count": 3487
         },
         {
           "id": "LHa33vkK-Yg",
@@ -1618,8 +1654,8 @@
           "url": "https://www.youtube.com/watch?v=LHa33vkK-Yg",
           "embed_url": "https://www.youtube.com/embed/LHa33vkK-Yg",
           "duration_seconds": 1774,
-          "view_count": 288381,
-          "like_count": 3717
+          "view_count": 288464,
+          "like_count": 3718
         }
       ]
     },
@@ -1630,6 +1666,18 @@
       "lang": "cn",
       "videos": [
         {
+          "id": "OQdzh8vWC0g",
+          "title": "2027習近平還能等多久？經濟見頂反而最危險！從「老男人出軌」看中共的下一步（文昭談古論今1791期）",
+          "description": "經濟衰退與國力見頂時，大國為何反而更容易走向軍事冒險？本期深入解析「大國見頂陷阱」，從中美實力消長、俄烏戰爭教訓、中共軍隊高層清洗，到二戰德軍、蘇聯阿富汗戰爭與蘇伊士運河危機的歷史借鏡，前瞻 2027 台海局勢與地緣政治風險。\n******\n00:00 什麼是「大國見頂陷阱」？國力走下坡反而更危險\n04:19 韓國學者李春根預警：中美實力差距拉大與時間窗口焦慮\n07:17 過去幾年為何沒動手？美國",
+          "thumbnail": "https://i.ytimg.com/vi/OQdzh8vWC0g/maxresdefault.jpg",
+          "published_at": "2026-12-05T01:13:03Z",
+          "url": "https://www.youtube.com/watch?v=OQdzh8vWC0g",
+          "embed_url": "https://www.youtube.com/embed/OQdzh8vWC0g",
+          "duration_seconds": 1204,
+          "view_count": 233817,
+          "like_count": 4215
+        },
+        {
           "id": "bz5zbvVNBi8",
           "title": "巴菲特逝世！用股神的眼光看習近平的產業押注，一個國家怎樣才能富得長久？（文昭談古論今1790期）",
           "description": "股神巴菲特逝世，他為何生前徹底清倉中石油與比亞迪？本集借鏡巴菲特的「長期主義」與商聖范蠡的治國智慧，深度對比習近平押注新質生產力、雄安新區的政策邏輯。帶你看懂個人與國家該如何建立糾錯機制與制度護城河，告別盲目「彎道超車」，才能真正富得長久。\n*****\n00:00 巴菲特逝世享年96歲，六十年傳奇回報與對中文圈的疏離\n 04:19 習近平的「壓艙石」為何被股神否定？央企做大難做強的困局 \n06:5",
@@ -1638,8 +1686,8 @@
           "url": "https://www.youtube.com/watch?v=bz5zbvVNBi8",
           "embed_url": "https://www.youtube.com/embed/bz5zbvVNBi8",
           "duration_seconds": 1490,
-          "view_count": 384868,
-          "like_count": 5119
+          "view_count": 403866,
+          "like_count": 5272
         },
         {
           "id": "56x-mG7jUqY",
@@ -1650,8 +1698,8 @@
           "url": "https://www.youtube.com/watch?v=56x-mG7jUqY",
           "embed_url": "https://www.youtube.com/embed/56x-mG7jUqY",
           "duration_seconds": 1230,
-          "view_count": 965763,
-          "like_count": 10374
+          "view_count": 1024398,
+          "like_count": 10752
         },
         {
           "id": "LJcFclYsHHE",
@@ -1662,8 +1710,8 @@
           "url": "https://www.youtube.com/watch?v=LJcFclYsHHE",
           "embed_url": "https://www.youtube.com/embed/LJcFclYsHHE",
           "duration_seconds": 1208,
-          "view_count": 607915,
-          "like_count": 12967
+          "view_count": 610008,
+          "like_count": 12990
         },
         {
           "id": "jqOmX84JJWg",
@@ -1674,8 +1722,8 @@
           "url": "https://www.youtube.com/watch?v=jqOmX84JJWg",
           "embed_url": "https://www.youtube.com/embed/jqOmX84JJWg",
           "duration_seconds": 1388,
-          "view_count": 768601,
-          "like_count": 5754
+          "view_count": 772899,
+          "like_count": 5760
         },
         {
           "id": "7Kxx1e1fPro",
@@ -1686,8 +1734,8 @@
           "url": "https://www.youtube.com/watch?v=7Kxx1e1fPro",
           "embed_url": "https://www.youtube.com/embed/7Kxx1e1fPro",
           "duration_seconds": 1381,
-          "view_count": 1170284,
-          "like_count": 6883
+          "view_count": 1178675,
+          "like_count": 6894
         },
         {
           "id": "-_02pTOyAHU",
@@ -1698,8 +1746,8 @@
           "url": "https://www.youtube.com/watch?v=-_02pTOyAHU",
           "embed_url": "https://www.youtube.com/embed/-_02pTOyAHU",
           "duration_seconds": 1436,
-          "view_count": 602045,
-          "like_count": 7696
+          "view_count": 603027,
+          "like_count": 7699
         },
         {
           "id": "2-uTLPymYo0",
@@ -1710,8 +1758,8 @@
           "url": "https://www.youtube.com/watch?v=2-uTLPymYo0",
           "embed_url": "https://www.youtube.com/embed/2-uTLPymYo0",
           "duration_seconds": 1348,
-          "view_count": 714837,
-          "like_count": 7080
+          "view_count": 717878,
+          "like_count": 7088
         },
         {
           "id": "rp19J0JRkgQ",
@@ -1722,8 +1770,8 @@
           "url": "https://www.youtube.com/watch?v=rp19J0JRkgQ",
           "embed_url": "https://www.youtube.com/embed/rp19J0JRkgQ",
           "duration_seconds": 1305,
-          "view_count": 636042,
-          "like_count": 5983
+          "view_count": 636454,
+          "like_count": 5985
         },
         {
           "id": "CajqOLuGEBo",
@@ -1734,7 +1782,7 @@
           "url": "https://www.youtube.com/watch?v=CajqOLuGEBo",
           "embed_url": "https://www.youtube.com/embed/CajqOLuGEBo",
           "duration_seconds": 1430,
-          "view_count": 535173,
+          "view_count": 535356,
           "like_count": 6930
         },
         {
@@ -1746,7 +1794,7 @@
           "url": "https://www.youtube.com/watch?v=J4-xys04l1A",
           "embed_url": "https://www.youtube.com/embed/J4-xys04l1A",
           "duration_seconds": 1214,
-          "view_count": 971632,
+          "view_count": 971798,
           "like_count": 10942
         },
         {
@@ -1758,8 +1806,8 @@
           "url": "https://www.youtube.com/watch?v=UIG5r85S2lQ",
           "embed_url": "https://www.youtube.com/embed/UIG5r85S2lQ",
           "duration_seconds": 1269,
-          "view_count": 571663,
-          "like_count": 7624
+          "view_count": 572334,
+          "like_count": 7632
         },
         {
           "id": "OgSCyOYWUvk",
@@ -1770,8 +1818,8 @@
           "url": "https://www.youtube.com/watch?v=OgSCyOYWUvk",
           "embed_url": "https://www.youtube.com/embed/OgSCyOYWUvk",
           "duration_seconds": 1382,
-          "view_count": 789218,
-          "like_count": 9327
+          "view_count": 789318,
+          "like_count": 9328
         },
         {
           "id": "Hz4yvNBEl9M",
@@ -1782,8 +1830,8 @@
           "url": "https://www.youtube.com/watch?v=Hz4yvNBEl9M",
           "embed_url": "https://www.youtube.com/embed/Hz4yvNBEl9M",
           "duration_seconds": 1310,
-          "view_count": 629124,
-          "like_count": 6430
+          "view_count": 630252,
+          "like_count": 6433
         },
         {
           "id": "IWodzO39icc",
@@ -1794,8 +1842,8 @@
           "url": "https://www.youtube.com/watch?v=IWodzO39icc",
           "embed_url": "https://www.youtube.com/embed/IWodzO39icc",
           "duration_seconds": 1445,
-          "view_count": 640019,
-          "like_count": 9409
+          "view_count": 640063,
+          "like_count": 9410
         },
         {
           "id": "cRGZEsEmXY8",
@@ -1806,7 +1854,7 @@
           "url": "https://www.youtube.com/watch?v=cRGZEsEmXY8",
           "embed_url": "https://www.youtube.com/embed/cRGZEsEmXY8",
           "duration_seconds": 1263,
-          "view_count": 981498,
+          "view_count": 983281,
           "like_count": 6628
         },
         {
@@ -1818,8 +1866,8 @@
           "url": "https://www.youtube.com/watch?v=y99kzDGQWUk",
           "embed_url": "https://www.youtube.com/embed/y99kzDGQWUk",
           "duration_seconds": 561,
-          "view_count": 243314,
-          "like_count": 3610
+          "view_count": 243358,
+          "like_count": 3611
         },
         {
           "id": "l8Nl539-Ock",
@@ -1830,7 +1878,7 @@
           "url": "https://www.youtube.com/watch?v=l8Nl539-Ock",
           "embed_url": "https://www.youtube.com/embed/l8Nl539-Ock",
           "duration_seconds": 1472,
-          "view_count": 1285628,
+          "view_count": 1285761,
           "like_count": 9023
         },
         {
@@ -1842,7 +1890,7 @@
           "url": "https://www.youtube.com/watch?v=4qhxVmbsUJc",
           "embed_url": "https://www.youtube.com/embed/4qhxVmbsUJc",
           "duration_seconds": 1532,
-          "view_count": 524765,
+          "view_count": 524861,
           "like_count": 6117
         },
         {
@@ -1854,8 +1902,8 @@
           "url": "https://www.youtube.com/watch?v=T7205syaQZ8",
           "embed_url": "https://www.youtube.com/embed/T7205syaQZ8",
           "duration_seconds": 1392,
-          "view_count": 1349196,
-          "like_count": 8918
+          "view_count": 1349254,
+          "like_count": 8917
         },
         {
           "id": "1hih91auHgo",
@@ -1866,7 +1914,7 @@
           "url": "https://www.youtube.com/watch?v=1hih91auHgo",
           "embed_url": "https://www.youtube.com/embed/1hih91auHgo",
           "duration_seconds": 1177,
-          "view_count": 611434,
+          "view_count": 611508,
           "like_count": 10398
         },
         {
@@ -1878,8 +1926,8 @@
           "url": "https://www.youtube.com/watch?v=5p94EHGG98E",
           "embed_url": "https://www.youtube.com/embed/5p94EHGG98E",
           "duration_seconds": 1390,
-          "view_count": 669679,
-          "like_count": 7787
+          "view_count": 669743,
+          "like_count": 7786
         },
         {
           "id": "UHoOPNSMbCA",
@@ -1890,8 +1938,8 @@
           "url": "https://www.youtube.com/watch?v=UHoOPNSMbCA",
           "embed_url": "https://www.youtube.com/embed/UHoOPNSMbCA",
           "duration_seconds": 1471,
-          "view_count": 678381,
-          "like_count": 9080
+          "view_count": 678443,
+          "like_count": 9081
         },
         {
           "id": "8jMU9-RdS1g",
@@ -1902,8 +1950,8 @@
           "url": "https://www.youtube.com/watch?v=8jMU9-RdS1g",
           "embed_url": "https://www.youtube.com/embed/8jMU9-RdS1g",
           "duration_seconds": 1481,
-          "view_count": 1578953,
-          "like_count": 13301
+          "view_count": 1582614,
+          "like_count": 13323
         },
         {
           "id": "BPx1pZFaasM",
@@ -1914,8 +1962,8 @@
           "url": "https://www.youtube.com/watch?v=BPx1pZFaasM",
           "embed_url": "https://www.youtube.com/embed/BPx1pZFaasM",
           "duration_seconds": 1293,
-          "view_count": 651687,
-          "like_count": 6012
+          "view_count": 651773,
+          "like_count": 6011
         },
         {
           "id": "bUkVTlca2EM",
@@ -1926,8 +1974,8 @@
           "url": "https://www.youtube.com/watch?v=bUkVTlca2EM",
           "embed_url": "https://www.youtube.com/embed/bUkVTlca2EM",
           "duration_seconds": 1543,
-          "view_count": 856177,
-          "like_count": 9502
+          "view_count": 856233,
+          "like_count": 9503
         },
         {
           "id": "qUg1acy5OWk",
@@ -1938,8 +1986,8 @@
           "url": "https://www.youtube.com/watch?v=qUg1acy5OWk",
           "embed_url": "https://www.youtube.com/embed/qUg1acy5OWk",
           "duration_seconds": 1400,
-          "view_count": 825808,
-          "like_count": 8726
+          "view_count": 825923,
+          "like_count": 8729
         },
         {
           "id": "JZrDxAlfC5I",
@@ -1950,7 +1998,7 @@
           "url": "https://www.youtube.com/watch?v=JZrDxAlfC5I",
           "embed_url": "https://www.youtube.com/embed/JZrDxAlfC5I",
           "duration_seconds": 1498,
-          "view_count": 625263,
+          "view_count": 625311,
           "like_count": 9409
         },
         {
@@ -1962,7 +2010,7 @@
           "url": "https://www.youtube.com/watch?v=ZEcJafyJETU",
           "embed_url": "https://www.youtube.com/embed/ZEcJafyJETU",
           "duration_seconds": 1358,
-          "view_count": 639836,
+          "view_count": 639862,
           "like_count": 8601
         },
         {
@@ -1974,20 +2022,8 @@
           "url": "https://www.youtube.com/watch?v=QMTwj-N-YQc",
           "embed_url": "https://www.youtube.com/embed/QMTwj-N-YQc",
           "duration_seconds": 853,
-          "view_count": 255150,
-          "like_count": 3956
-        },
-        {
-          "id": "nVElZfkXnDA",
-          "title": "薄瓜瓜突然高調「鍵政」，潘石屹飯局「洩密」：他們為何此時開口，中國的政治風向變了？（文昭談古論今1763期）",
-          "description": "歡迎大家加入《文昭談古論今》YouTube會員——談古論今諮議局！每週開議 😄🌹👏。\nhttps://www.youtube.com/channel/UCtAIPjABiQD3qjlEl1T5VpA/join",
-          "thumbnail": "https://i.ytimg.com/vi/nVElZfkXnDA/maxresdefault.jpg",
-          "published_at": "2026-10-03T00:36:55Z",
-          "url": "https://www.youtube.com/watch?v=nVElZfkXnDA",
-          "embed_url": "https://www.youtube.com/embed/nVElZfkXnDA",
-          "duration_seconds": 1416,
-          "view_count": 1065210,
-          "like_count": 10097
+          "view_count": 255368,
+          "like_count": 3958
         }
       ]
     },
@@ -2006,8 +2042,8 @@
           "url": "https://www.youtube.com/watch?v=O3lQedKRhDE",
           "embed_url": "https://www.youtube.com/embed/O3lQedKRhDE",
           "duration_seconds": 1796,
-          "view_count": 465,
-          "like_count": 16
+          "view_count": 7874,
+          "like_count": 64
         },
         {
           "id": "tI9msjLIF-Y",
@@ -2018,8 +2054,8 @@
           "url": "https://www.youtube.com/watch?v=tI9msjLIF-Y",
           "embed_url": "https://www.youtube.com/embed/tI9msjLIF-Y",
           "duration_seconds": 887,
-          "view_count": 2992,
-          "like_count": 83
+          "view_count": 18430,
+          "like_count": 151
         },
         {
           "id": "OHn9xtFYPdM",
@@ -2030,8 +2066,8 @@
           "url": "https://www.youtube.com/watch?v=OHn9xtFYPdM",
           "embed_url": "https://www.youtube.com/embed/OHn9xtFYPdM",
           "duration_seconds": 323,
-          "view_count": 9350,
-          "like_count": 99
+          "view_count": 14413,
+          "like_count": 140
         },
         {
           "id": "dM-KMbBIrKI",
@@ -2042,8 +2078,8 @@
           "url": "https://www.youtube.com/watch?v=dM-KMbBIrKI",
           "embed_url": "https://www.youtube.com/embed/dM-KMbBIrKI",
           "duration_seconds": 1796,
-          "view_count": 10957,
-          "like_count": 70
+          "view_count": 11444,
+          "like_count": 71
         },
         {
           "id": "R_iivqHSmqI",
@@ -2054,8 +2090,8 @@
           "url": "https://www.youtube.com/watch?v=R_iivqHSmqI",
           "embed_url": "https://www.youtube.com/embed/R_iivqHSmqI",
           "duration_seconds": 888,
-          "view_count": 33837,
-          "like_count": 189
+          "view_count": 35859,
+          "like_count": 192
         },
         {
           "id": "2x6LLgmroVo",
@@ -2066,31 +2102,7 @@
           "url": "https://www.youtube.com/watch?v=2x6LLgmroVo",
           "embed_url": "https://www.youtube.com/embed/2x6LLgmroVo",
           "duration_seconds": 421,
-          "view_count": 17019,
-          "like_count": 145
-        },
-        {
-          "id": "leeEG5TXAkI",
-          "title": "美国之音中文广播 (2026年12月2日) 卢比奥国务卿：美国针对伊朗的经济压力正在发挥作用，目前无需采取军事行动；金正恩首次对华国事访问，中朝各打什么算盘？",
-          "description": "#美国之音中文广播 今天的重点新闻内容包括：1) 美国国务卿卢比奥说，美国施压行动导致伊朗经济所承受的压力日益沉重，对德黑兰重启军事打击因此变得不必要 2) 美国特使贾里德·库什纳说，华盛顿已要求俄罗斯总统弗拉基米尔·普京实现停火 3) 国会众议院两个委员会对英伟达首席执行官黄仁勋进行了质询；有议员说，黄仁勋承认部分英伟达芯片被转运至中国 4)美国国务卿卢比奥在北约外长会议上警告说，乌克兰战争有蔓",
-          "thumbnail": "https://i.ytimg.com/vi/leeEG5TXAkI/maxresdefault.jpg",
-          "published_at": "2026-12-02T23:00:04Z",
-          "url": "https://www.youtube.com/watch?v=leeEG5TXAkI",
-          "embed_url": "https://www.youtube.com/embed/leeEG5TXAkI",
-          "duration_seconds": 1796,
-          "view_count": 19372,
-          "like_count": 113
-        },
-        {
-          "id": "tWJ5f3mRV5c",
-          "title": "VOA今日焦点 (2026年12月2日) 黄仁勋首日闭门问询 承认英伟达部分芯片被转运至中国",
-          "description": "2026年12月2日《#VOA今日焦点》重点新闻内容包括：俄罗斯总统普京是否出席迈阿密二十国集团峰会备受关注；北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外；美国会近12小时闭门问询后，黄仁勋再度公开露面；朝鲜领导人金正恩星期二抵达北京展开国事访问；世界各国领袖、政商界人士悼念巴菲特；美国务院：祝贺台湾再次举行成功民主选举，美国介选指控非事实。",
-          "thumbnail": "https://i.ytimg.com/vi/tWJ5f3mRV5c/maxresdefault.jpg",
-          "published_at": "2026-12-02T22:19:03Z",
-          "url": "https://www.youtube.com/watch?v=tWJ5f3mRV5c",
-          "embed_url": "https://www.youtube.com/embed/tWJ5f3mRV5c",
-          "duration_seconds": 890,
-          "view_count": 23014,
+          "view_count": 19036,
           "like_count": 155
         }
       ]
@@ -2110,7 +2122,7 @@
           "url": "https://www.youtube.com/watch?v=hSNQD-dNugM",
           "embed_url": "https://www.youtube.com/embed/hSNQD-dNugM",
           "duration_seconds": 559,
-          "view_count": 51105,
+          "view_count": 51295,
           "like_count": 424
         },
         {
@@ -2122,7 +2134,7 @@
           "url": "https://www.youtube.com/watch?v=hTAjhC8-en4",
           "embed_url": "https://www.youtube.com/embed/hTAjhC8-en4",
           "duration_seconds": 1026,
-          "view_count": 24641,
+          "view_count": 24697,
           "like_count": 854
         },
         {
@@ -2134,8 +2146,8 @@
           "url": "https://www.youtube.com/watch?v=5eNqjK9HwJQ",
           "embed_url": "https://www.youtube.com/embed/5eNqjK9HwJQ",
           "duration_seconds": 646,
-          "view_count": 22196,
-          "like_count": 575
+          "view_count": 22237,
+          "like_count": 576
         },
         {
           "id": "DscrGKyRU1M",
@@ -2146,8 +2158,8 @@
           "url": "https://www.youtube.com/watch?v=DscrGKyRU1M",
           "embed_url": "https://www.youtube.com/embed/DscrGKyRU1M",
           "duration_seconds": 794,
-          "view_count": 92393,
-          "like_count": 1373
+          "view_count": 92745,
+          "like_count": 1374
         },
         {
           "id": "5rDTfseBNMU",
@@ -2158,7 +2170,7 @@
           "url": "https://www.youtube.com/watch?v=5rDTfseBNMU",
           "embed_url": "https://www.youtube.com/embed/5rDTfseBNMU",
           "duration_seconds": 816,
-          "view_count": 46914,
+          "view_count": 46950,
           "like_count": 776
         },
         {
@@ -2170,7 +2182,7 @@
           "url": "https://www.youtube.com/watch?v=m9h7y08SGIM",
           "embed_url": "https://www.youtube.com/embed/m9h7y08SGIM",
           "duration_seconds": 733,
-          "view_count": 27053,
+          "view_count": 27067,
           "like_count": 627
         },
         {
@@ -2182,7 +2194,7 @@
           "url": "https://www.youtube.com/watch?v=E0y_eF3iD7k",
           "embed_url": "https://www.youtube.com/embed/E0y_eF3iD7k",
           "duration_seconds": 1456,
-          "view_count": 30245,
+          "view_count": 30256,
           "like_count": 665
         },
         {
@@ -2194,7 +2206,7 @@
           "url": "https://www.youtube.com/watch?v=-r7E6dsi6_E",
           "embed_url": "https://www.youtube.com/embed/-r7E6dsi6_E",
           "duration_seconds": 1897,
-          "view_count": 27400,
+          "view_count": 27413,
           "like_count": 763
         },
         {
@@ -2206,7 +2218,7 @@
           "url": "https://www.youtube.com/watch?v=x-FQC9I_i5U",
           "embed_url": "https://www.youtube.com/embed/x-FQC9I_i5U",
           "duration_seconds": 1449,
-          "view_count": 32494,
+          "view_count": 32505,
           "like_count": 920
         },
         {
@@ -2218,7 +2230,7 @@
           "url": "https://www.youtube.com/watch?v=RM3kESaXpEE",
           "embed_url": "https://www.youtube.com/embed/RM3kESaXpEE",
           "duration_seconds": 940,
-          "view_count": 48437,
+          "view_count": 48445,
           "like_count": 1255
         },
         {
@@ -2230,7 +2242,7 @@
           "url": "https://www.youtube.com/watch?v=KGDpYMOMcOo",
           "embed_url": "https://www.youtube.com/embed/KGDpYMOMcOo",
           "duration_seconds": 1320,
-          "view_count": 53230,
+          "view_count": 53250,
           "like_count": 951
         },
         {
@@ -2242,7 +2254,7 @@
           "url": "https://www.youtube.com/watch?v=HKEzBklE0a8",
           "embed_url": "https://www.youtube.com/embed/HKEzBklE0a8",
           "duration_seconds": 852,
-          "view_count": 35604,
+          "view_count": 35611,
           "like_count": 809
         },
         {
@@ -2254,8 +2266,8 @@
           "url": "https://www.youtube.com/watch?v=E9PuK_HYIrs",
           "embed_url": "https://www.youtube.com/embed/E9PuK_HYIrs",
           "duration_seconds": 1086,
-          "view_count": 153579,
-          "like_count": 1853
+          "view_count": 153648,
+          "like_count": 1854
         },
         {
           "id": "nFKiwGHqpsA",
@@ -2266,8 +2278,8 @@
           "url": "https://www.youtube.com/watch?v=nFKiwGHqpsA",
           "embed_url": "https://www.youtube.com/embed/nFKiwGHqpsA",
           "duration_seconds": 2901,
-          "view_count": 176416,
-          "like_count": 3245
+          "view_count": 176534,
+          "like_count": 3246
         },
         {
           "id": "BjN19kS-8ec",
@@ -2278,8 +2290,8 @@
           "url": "https://www.youtube.com/watch?v=BjN19kS-8ec",
           "embed_url": "https://www.youtube.com/embed/BjN19kS-8ec",
           "duration_seconds": 2605,
-          "view_count": 80724,
-          "like_count": 1641
+          "view_count": 80781,
+          "like_count": 1644
         },
         {
           "id": "hDnASj_jXsk",
@@ -2290,7 +2302,7 @@
           "url": "https://www.youtube.com/watch?v=hDnASj_jXsk",
           "embed_url": "https://www.youtube.com/embed/hDnASj_jXsk",
           "duration_seconds": 7260,
-          "view_count": 45274,
+          "view_count": 45294,
           "like_count": 1228
         },
         {
@@ -2302,7 +2314,7 @@
           "url": "https://www.youtube.com/watch?v=65vMspZElCg",
           "embed_url": "https://www.youtube.com/embed/65vMspZElCg",
           "duration_seconds": 918,
-          "view_count": 71988,
+          "view_count": 72010,
           "like_count": 1101
         },
         {
@@ -2314,8 +2326,8 @@
           "url": "https://www.youtube.com/watch?v=Mtjvam8lQUY",
           "embed_url": "https://www.youtube.com/embed/Mtjvam8lQUY",
           "duration_seconds": 2260,
-          "view_count": 53501,
-          "like_count": 1246
+          "view_count": 53521,
+          "like_count": 1248
         },
         {
           "id": "iBdMSwiyuRQ",
@@ -2326,7 +2338,7 @@
           "url": "https://www.youtube.com/watch?v=iBdMSwiyuRQ",
           "embed_url": "https://www.youtube.com/embed/iBdMSwiyuRQ",
           "duration_seconds": 3952,
-          "view_count": 147714,
+          "view_count": 147815,
           "like_count": 2942
         },
         {
@@ -2338,8 +2350,8 @@
           "url": "https://www.youtube.com/watch?v=Cn6yAnTlke4",
           "embed_url": "https://www.youtube.com/embed/Cn6yAnTlke4",
           "duration_seconds": 1333,
-          "view_count": 59884,
-          "like_count": 1027
+          "view_count": 59904,
+          "like_count": 1028
         },
         {
           "id": "fNcx3lGoIK4",
@@ -2350,8 +2362,8 @@
           "url": "https://www.youtube.com/watch?v=fNcx3lGoIK4",
           "embed_url": "https://www.youtube.com/embed/fNcx3lGoIK4",
           "duration_seconds": 855,
-          "view_count": 34424,
-          "like_count": 773
+          "view_count": 34426,
+          "like_count": 774
         },
         {
           "id": "T_Wib-suBsQ",
@@ -2362,8 +2374,8 @@
           "url": "https://www.youtube.com/watch?v=T_Wib-suBsQ",
           "embed_url": "https://www.youtube.com/embed/T_Wib-suBsQ",
           "duration_seconds": 1583,
-          "view_count": 41202,
-          "like_count": 1284
+          "view_count": 41223,
+          "like_count": 1285
         },
         {
           "id": "u9TlDjS-oNI",
@@ -2374,7 +2386,7 @@
           "url": "https://www.youtube.com/watch?v=u9TlDjS-oNI",
           "embed_url": "https://www.youtube.com/embed/u9TlDjS-oNI",
           "duration_seconds": 1278,
-          "view_count": 36634,
+          "view_count": 36648,
           "like_count": 885
         },
         {
@@ -2386,8 +2398,8 @@
           "url": "https://www.youtube.com/watch?v=V0za4BdLtE0",
           "embed_url": "https://www.youtube.com/embed/V0za4BdLtE0",
           "duration_seconds": 2149,
-          "view_count": 113043,
-          "like_count": 2195
+          "view_count": 113105,
+          "like_count": 2196
         },
         {
           "id": "a3XBfMSRC0E",
@@ -2398,8 +2410,8 @@
           "url": "https://www.youtube.com/watch?v=a3XBfMSRC0E",
           "embed_url": "https://www.youtube.com/embed/a3XBfMSRC0E",
           "duration_seconds": 3212,
-          "view_count": 218275,
-          "like_count": 3786
+          "view_count": 218461,
+          "like_count": 3787
         },
         {
           "id": "GAju8MHzZEE",
@@ -2410,8 +2422,8 @@
           "url": "https://www.youtube.com/watch?v=GAju8MHzZEE",
           "embed_url": "https://www.youtube.com/embed/GAju8MHzZEE",
           "duration_seconds": 1930,
-          "view_count": 179958,
-          "like_count": 3647
+          "view_count": 180089,
+          "like_count": 3648
         },
         {
           "id": "x9jAHY4bVtU",
@@ -2422,7 +2434,7 @@
           "url": "https://www.youtube.com/watch?v=x9jAHY4bVtU",
           "embed_url": "https://www.youtube.com/embed/x9jAHY4bVtU",
           "duration_seconds": 1514,
-          "view_count": 29387,
+          "view_count": 29398,
           "like_count": 918
         }
       ]
@@ -2442,8 +2454,8 @@
           "url": "https://www.youtube.com/watch?v=vWbrjkqwXkQ",
           "embed_url": "https://www.youtube.com/embed/vWbrjkqwXkQ",
           "duration_seconds": 1744,
-          "view_count": 23018,
-          "like_count": 647
+          "view_count": 100708,
+          "like_count": 1575
         },
         {
           "id": "wqNIzUmNt9M",
@@ -2454,8 +2466,8 @@
           "url": "https://www.youtube.com/watch?v=wqNIzUmNt9M",
           "embed_url": "https://www.youtube.com/embed/wqNIzUmNt9M",
           "duration_seconds": 1981,
-          "view_count": 158045,
-          "like_count": 2233
+          "view_count": 158683,
+          "like_count": 2242
         },
         {
           "id": "-oA6oLxWpJg",
@@ -2466,8 +2478,8 @@
           "url": "https://www.youtube.com/watch?v=-oA6oLxWpJg",
           "embed_url": "https://www.youtube.com/embed/-oA6oLxWpJg",
           "duration_seconds": 1765,
-          "view_count": 281636,
-          "like_count": 3666
+          "view_count": 283113,
+          "like_count": 3676
         },
         {
           "id": "JVHkb8PTMvc",
@@ -2478,7 +2490,7 @@
           "url": "https://www.youtube.com/watch?v=JVHkb8PTMvc",
           "embed_url": "https://www.youtube.com/embed/JVHkb8PTMvc",
           "duration_seconds": 898,
-          "view_count": 135404,
+          "view_count": 135537,
           "like_count": 1831
         },
         {
@@ -2490,8 +2502,8 @@
           "url": "https://www.youtube.com/watch?v=G_Jrexy_5Bg",
           "embed_url": "https://www.youtube.com/embed/G_Jrexy_5Bg",
           "duration_seconds": 1631,
-          "view_count": 205191,
-          "like_count": 2822
+          "view_count": 205284,
+          "like_count": 2824
         },
         {
           "id": "pvl3z_GyU2Y",
@@ -2502,8 +2514,8 @@
           "url": "https://www.youtube.com/watch?v=pvl3z_GyU2Y",
           "embed_url": "https://www.youtube.com/embed/pvl3z_GyU2Y",
           "duration_seconds": 1664,
-          "view_count": 136502,
-          "like_count": 1978
+          "view_count": 137070,
+          "like_count": 1981
         },
         {
           "id": "2TM8W66NI_8",
@@ -2514,8 +2526,8 @@
           "url": "https://www.youtube.com/watch?v=2TM8W66NI_8",
           "embed_url": "https://www.youtube.com/embed/2TM8W66NI_8",
           "duration_seconds": 1247,
-          "view_count": 171266,
-          "like_count": 2358
+          "view_count": 171384,
+          "like_count": 2359
         }
       ]
     },
@@ -2526,6 +2538,18 @@
       "lang": "en",
       "videos": [
         {
+          "id": "nPeqb7so9L4",
+          "title": "Raspberry Pi Local AI Memory (build with me)",
+          "description": "Start building with Codex 👉 https://chatgpt.com/download/\n\nIn this video I show you how to build a local AI memory system using a raspberry pi.\n\nFree video companion resource (contains the runbook)  👉",
+          "thumbnail": "https://i.ytimg.com/vi/nPeqb7so9L4/maxresdefault.jpg",
+          "published_at": "2026-12-05T11:15:12Z",
+          "url": "https://www.youtube.com/watch?v=nPeqb7so9L4",
+          "embed_url": "https://www.youtube.com/embed/nPeqb7so9L4",
+          "duration_seconds": 890,
+          "view_count": 11647,
+          "like_count": 550
+        },
+        {
           "id": "mn0agTT8lG8",
           "title": "Here's the AI Roadmap You Actually Need",
           "description": "Claim your free $5 on Crusoe Intelligence Foundry today 👉https://console.crusoecloud.com/request-foundry?utm_source=tinahuang&utm_medium=influencer&utm_campaign=mi-su-credits\n\nIn this video, I walk th",
@@ -2534,8 +2558,8 @@
           "url": "https://www.youtube.com/watch?v=mn0agTT8lG8",
           "embed_url": "https://www.youtube.com/embed/mn0agTT8lG8",
           "duration_seconds": 1532,
-          "view_count": 600345,
-          "like_count": 11979
+          "view_count": 603440,
+          "like_count": 12032
         },
         {
           "id": "rPGJhrunbxo",
@@ -2546,8 +2570,8 @@
           "url": "https://www.youtube.com/watch?v=rPGJhrunbxo",
           "embed_url": "https://www.youtube.com/embed/rPGJhrunbxo",
           "duration_seconds": 1463,
-          "view_count": 2468143,
-          "like_count": 40847
+          "view_count": 2472858,
+          "like_count": 40934
         },
         {
           "id": "hbsce4HNL7o",
@@ -2558,8 +2582,8 @@
           "url": "https://www.youtube.com/watch?v=hbsce4HNL7o",
           "embed_url": "https://www.youtube.com/embed/hbsce4HNL7o",
           "duration_seconds": 4250,
-          "view_count": 112387,
-          "like_count": 1355
+          "view_count": 112462,
+          "like_count": 1356
         },
         {
           "id": "4Hvkv_I8QDE",
@@ -2570,8 +2594,8 @@
           "url": "https://www.youtube.com/watch?v=4Hvkv_I8QDE",
           "embed_url": "https://www.youtube.com/embed/4Hvkv_I8QDE",
           "duration_seconds": 1477,
-          "view_count": 1281388,
-          "like_count": 18216
+          "view_count": 1284800,
+          "like_count": 18265
         },
         {
           "id": "NMYQt25otes",
@@ -2582,8 +2606,8 @@
           "url": "https://www.youtube.com/watch?v=NMYQt25otes",
           "embed_url": "https://www.youtube.com/embed/NMYQt25otes",
           "duration_seconds": 653,
-          "view_count": 123991,
-          "like_count": 1789
+          "view_count": 124114,
+          "like_count": 1790
         },
         {
           "id": "1CLc-VeEivk",
@@ -2594,8 +2618,8 @@
           "url": "https://www.youtube.com/watch?v=1CLc-VeEivk",
           "embed_url": "https://www.youtube.com/embed/1CLc-VeEivk",
           "duration_seconds": 984,
-          "view_count": 277046,
-          "like_count": 4621
+          "view_count": 277414,
+          "like_count": 4626
         },
         {
           "id": "--8pJvYNcX4",
@@ -2606,8 +2630,8 @@
           "url": "https://www.youtube.com/watch?v=--8pJvYNcX4",
           "embed_url": "https://www.youtube.com/embed/--8pJvYNcX4",
           "duration_seconds": 1224,
-          "view_count": 236325,
-          "like_count": 5868
+          "view_count": 236700,
+          "like_count": 5873
         },
         {
           "id": "sbmP6i-MChk",
@@ -2618,8 +2642,8 @@
           "url": "https://www.youtube.com/watch?v=sbmP6i-MChk",
           "embed_url": "https://www.youtube.com/embed/sbmP6i-MChk",
           "duration_seconds": 651,
-          "view_count": 791888,
-          "like_count": 22344
+          "view_count": 792979,
+          "like_count": 22362
         },
         {
           "id": "5_N84t1rUU0",
@@ -2630,8 +2654,8 @@
           "url": "https://www.youtube.com/watch?v=5_N84t1rUU0",
           "embed_url": "https://www.youtube.com/embed/5_N84t1rUU0",
           "duration_seconds": 1780,
-          "view_count": 911277,
-          "like_count": 18231
+          "view_count": 912946,
+          "like_count": 18249
         },
         {
           "id": "W_wW6AFrqQo",
@@ -2642,20 +2666,8 @@
           "url": "https://www.youtube.com/watch?v=W_wW6AFrqQo",
           "embed_url": "https://www.youtube.com/embed/W_wW6AFrqQo",
           "duration_seconds": 1369,
-          "view_count": 132276,
-          "like_count": 4069
-        },
-        {
-          "id": "hR1-I0YPy3U",
-          "title": "The Only AI Tools You Need",
-          "description": "Sign up for a free account to receive 250 free search credits 👉https://serpapi.com/tinahuang\n\n📝 Video Resources (prompts, etc.) 👉 https://www.lonelyoctopus.com/download-resource-my-favorite-ai-tools?u",
-          "thumbnail": "https://i.ytimg.com/vi/hR1-I0YPy3U/maxresdefault.jpg",
-          "published_at": "2026-06-29T11:30:23Z",
-          "url": "https://www.youtube.com/watch?v=hR1-I0YPy3U",
-          "embed_url": "https://www.youtube.com/embed/hR1-I0YPy3U",
-          "duration_seconds": 799,
-          "view_count": 99065,
-          "like_count": 3244
+          "view_count": 132374,
+          "like_count": 4068
         }
       ]
     },
@@ -2674,8 +2686,8 @@
           "url": "https://www.youtube.com/watch?v=jAz1aVwKWzM",
           "embed_url": "https://www.youtube.com/embed/jAz1aVwKWzM",
           "duration_seconds": 996,
-          "view_count": 13807,
-          "like_count": 354
+          "view_count": 43686,
+          "like_count": 716
         },
         {
           "id": "klSvOYZtEM0",
@@ -2686,8 +2698,8 @@
           "url": "https://www.youtube.com/watch?v=klSvOYZtEM0",
           "embed_url": "https://www.youtube.com/embed/klSvOYZtEM0",
           "duration_seconds": 1451,
-          "view_count": 20211,
-          "like_count": 391
+          "view_count": 20969,
+          "like_count": 404
         },
         {
           "id": "ctv66dKRWnU",
@@ -2698,8 +2710,8 @@
           "url": "https://www.youtube.com/watch?v=ctv66dKRWnU",
           "embed_url": "https://www.youtube.com/embed/ctv66dKRWnU",
           "duration_seconds": 815,
-          "view_count": 21965,
-          "like_count": 380
+          "view_count": 22106,
+          "like_count": 382
         },
         {
           "id": "aRQ5e9uy7Ug",
@@ -2710,7 +2722,7 @@
           "url": "https://www.youtube.com/watch?v=aRQ5e9uy7Ug",
           "embed_url": "https://www.youtube.com/embed/aRQ5e9uy7Ug",
           "duration_seconds": 558,
-          "view_count": 30281,
+          "view_count": 30406,
           "like_count": 418
         },
         {
@@ -2722,7 +2734,7 @@
           "url": "https://www.youtube.com/watch?v=SDipcfxxa8s",
           "embed_url": "https://www.youtube.com/embed/SDipcfxxa8s",
           "duration_seconds": 735,
-          "view_count": 28768,
+          "view_count": 28808,
           "like_count": 348
         },
         {
@@ -2734,8 +2746,8 @@
           "url": "https://www.youtube.com/watch?v=6RAjpFNnST8",
           "embed_url": "https://www.youtube.com/embed/6RAjpFNnST8",
           "duration_seconds": 628,
-          "view_count": 67157,
-          "like_count": 565
+          "view_count": 67425,
+          "like_count": 568
         }
       ]
     },
@@ -2754,8 +2766,8 @@
           "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
           "embed_url": "https://www.youtube.com/embed/EWvNQjAaOHw",
           "duration_seconds": 7872,
-          "view_count": 3025954,
-          "like_count": 71187
+          "view_count": 3027754,
+          "like_count": 71196
         },
         {
           "id": "7xTGNNLPyMI",
@@ -2766,8 +2778,8 @@
           "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
           "embed_url": "https://www.youtube.com/embed/7xTGNNLPyMI",
           "duration_seconds": 12684,
-          "view_count": 11353457,
-          "like_count": 145450
+          "view_count": 11368881,
+          "like_count": 145504
         },
         {
           "id": "l8pRSuU81PU",
@@ -2778,8 +2790,8 @@
           "url": "https://www.youtube.com/watch?v=l8pRSuU81PU",
           "embed_url": "https://www.youtube.com/embed/l8pRSuU81PU",
           "duration_seconds": 14486,
-          "view_count": 1258886,
-          "like_count": 33191
+          "view_count": 1259377,
+          "like_count": 33195
         },
         {
           "id": "zduSFxRajkE",
@@ -2790,8 +2802,8 @@
           "url": "https://www.youtube.com/watch?v=zduSFxRajkE",
           "embed_url": "https://www.youtube.com/embed/zduSFxRajkE",
           "duration_seconds": 8015,
-          "view_count": 1289277,
-          "like_count": 30045
+          "view_count": 1289941,
+          "like_count": 30051
         },
         {
           "id": "zjkBMFhNj_g",
@@ -2802,8 +2814,8 @@
           "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
           "embed_url": "https://www.youtube.com/embed/zjkBMFhNj_g",
           "duration_seconds": 3588,
-          "view_count": 4470444,
-          "like_count": 106899
+          "view_count": 4472889,
+          "like_count": 106924
         },
         {
           "id": "kCc8FmEb1nY",
@@ -2814,8 +2826,8 @@
           "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
           "embed_url": "https://www.youtube.com/embed/kCc8FmEb1nY",
           "duration_seconds": 6980,
-          "view_count": 8496659,
-          "like_count": 174129
+          "view_count": 8501105,
+          "like_count": 174177
         },
         {
           "id": "t3YJ5hKiMQ0",
@@ -2826,8 +2838,8 @@
           "url": "https://www.youtube.com/watch?v=t3YJ5hKiMQ0",
           "embed_url": "https://www.youtube.com/embed/t3YJ5hKiMQ0",
           "duration_seconds": 3382,
-          "view_count": 310528,
-          "like_count": 5052
+          "view_count": 310641,
+          "like_count": 5054
         },
         {
           "id": "q8SA3rM6ckI",
@@ -2838,8 +2850,8 @@
           "url": "https://www.youtube.com/watch?v=q8SA3rM6ckI",
           "embed_url": "https://www.youtube.com/embed/q8SA3rM6ckI",
           "duration_seconds": 6924,
-          "view_count": 397255,
-          "like_count": 6224
+          "view_count": 397362,
+          "like_count": 6225
         },
         {
           "id": "P6sfmUTpUmc",
@@ -2850,8 +2862,8 @@
           "url": "https://www.youtube.com/watch?v=P6sfmUTpUmc",
           "embed_url": "https://www.youtube.com/embed/P6sfmUTpUmc",
           "duration_seconds": 6958,
-          "view_count": 580662,
-          "like_count": 9392
+          "view_count": 580849,
+          "like_count": 9393
         },
         {
           "id": "TCH_1BHY58I",
@@ -2862,8 +2874,8 @@
           "url": "https://www.youtube.com/watch?v=TCH_1BHY58I",
           "embed_url": "https://www.youtube.com/embed/TCH_1BHY58I",
           "duration_seconds": 4540,
-          "view_count": 625479,
-          "like_count": 10049
+          "view_count": 625689,
+          "like_count": 10051
         },
         {
           "id": "PaCmpygFfXo",
@@ -2874,8 +2886,8 @@
           "url": "https://www.youtube.com/watch?v=PaCmpygFfXo",
           "embed_url": "https://www.youtube.com/embed/PaCmpygFfXo",
           "duration_seconds": 7065,
-          "view_count": 1351237,
-          "like_count": 21448
+          "view_count": 1351758,
+          "like_count": 21452
         },
         {
           "id": "2oKjtvYslMY",
@@ -2886,7 +2898,7 @@
           "url": "https://www.youtube.com/watch?v=2oKjtvYslMY",
           "embed_url": "https://www.youtube.com/embed/2oKjtvYslMY",
           "duration_seconds": 1166,
-          "view_count": 39638,
+          "view_count": 39647,
           "like_count": 636
         },
         {
@@ -2898,8 +2910,8 @@
           "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
           "embed_url": "https://www.youtube.com/embed/VMj-3S1tku0",
           "duration_seconds": 8752,
-          "view_count": 4600562,
-          "like_count": 86670
+          "view_count": 4603919,
+          "like_count": 86699
         },
         {
           "id": "vEnetcj_728",
@@ -2910,7 +2922,7 @@
           "url": "https://www.youtube.com/watch?v=vEnetcj_728",
           "embed_url": "https://www.youtube.com/embed/vEnetcj_728",
           "duration_seconds": 303,
-          "view_count": 100582,
+          "view_count": 100632,
           "like_count": 674
         }
       ]
@@ -2930,8 +2942,8 @@
           "url": "https://www.youtube.com/watch?v=e0EGefCi7GE",
           "embed_url": "https://www.youtube.com/embed/e0EGefCi7GE",
           "duration_seconds": 906,
-          "view_count": 118282,
-          "like_count": 1499
+          "view_count": 119660,
+          "like_count": 1510
         },
         {
           "id": "9Hwanevuhd8",
@@ -2942,8 +2954,8 @@
           "url": "https://www.youtube.com/watch?v=9Hwanevuhd8",
           "embed_url": "https://www.youtube.com/embed/9Hwanevuhd8",
           "duration_seconds": 1090,
-          "view_count": 182102,
-          "like_count": 2453
+          "view_count": 182773,
+          "like_count": 2461
         },
         {
           "id": "ofzHbyxkpVg",
@@ -2954,8 +2966,8 @@
           "url": "https://www.youtube.com/watch?v=ofzHbyxkpVg",
           "embed_url": "https://www.youtube.com/embed/ofzHbyxkpVg",
           "duration_seconds": 861,
-          "view_count": 130574,
-          "like_count": 1114
+          "view_count": 131041,
+          "like_count": 1117
         },
         {
           "id": "HdI_aYzgJIg",
@@ -2966,8 +2978,8 @@
           "url": "https://www.youtube.com/watch?v=HdI_aYzgJIg",
           "embed_url": "https://www.youtube.com/embed/HdI_aYzgJIg",
           "duration_seconds": 921,
-          "view_count": 383205,
-          "like_count": 3984
+          "view_count": 384596,
+          "like_count": 4003
         },
         {
           "id": "peP_o66u-vM",
@@ -2978,8 +2990,8 @@
           "url": "https://www.youtube.com/watch?v=peP_o66u-vM",
           "embed_url": "https://www.youtube.com/embed/peP_o66u-vM",
           "duration_seconds": 877,
-          "view_count": 222785,
-          "like_count": 2557
+          "view_count": 223193,
+          "like_count": 2561
         },
         {
           "id": "N1Fm4JYae1I",
@@ -2990,8 +3002,8 @@
           "url": "https://www.youtube.com/watch?v=N1Fm4JYae1I",
           "embed_url": "https://www.youtube.com/embed/N1Fm4JYae1I",
           "duration_seconds": 789,
-          "view_count": 279104,
-          "like_count": 4198
+          "view_count": 280081,
+          "like_count": 4216
         },
         {
           "id": "KmcTu2EigTs",
@@ -3002,8 +3014,8 @@
           "url": "https://www.youtube.com/watch?v=KmcTu2EigTs",
           "embed_url": "https://www.youtube.com/embed/KmcTu2EigTs",
           "duration_seconds": 1175,
-          "view_count": 652608,
-          "like_count": 6811
+          "view_count": 654139,
+          "like_count": 6823
         },
         {
           "id": "cEEw1AbeysI",
@@ -3014,8 +3026,8 @@
           "url": "https://www.youtube.com/watch?v=cEEw1AbeysI",
           "embed_url": "https://www.youtube.com/embed/cEEw1AbeysI",
           "duration_seconds": 886,
-          "view_count": 103284,
-          "like_count": 2024
+          "view_count": 103455,
+          "like_count": 2025
         },
         {
           "id": "VeWf0l4ci6Y",
@@ -3026,7 +3038,7 @@
           "url": "https://www.youtube.com/watch?v=VeWf0l4ci6Y",
           "embed_url": "https://www.youtube.com/embed/VeWf0l4ci6Y",
           "duration_seconds": 877,
-          "view_count": 375573,
+          "view_count": 376145,
           "like_count": 6180
         },
         {
@@ -3038,8 +3050,8 @@
           "url": "https://www.youtube.com/watch?v=7GkIWPPC9i0",
           "embed_url": "https://www.youtube.com/embed/7GkIWPPC9i0",
           "duration_seconds": 943,
-          "view_count": 279790,
-          "like_count": 4371
+          "view_count": 279951,
+          "like_count": 4372
         },
         {
           "id": "msFxQ7OYPj8",
@@ -3050,8 +3062,8 @@
           "url": "https://www.youtube.com/watch?v=msFxQ7OYPj8",
           "embed_url": "https://www.youtube.com/embed/msFxQ7OYPj8",
           "duration_seconds": 797,
-          "view_count": 543422,
-          "like_count": 11436
+          "view_count": 544198,
+          "like_count": 11443
         },
         {
           "id": "4wvLHFgnQZQ",
@@ -3062,7 +3074,7 @@
           "url": "https://www.youtube.com/watch?v=4wvLHFgnQZQ",
           "embed_url": "https://www.youtube.com/embed/4wvLHFgnQZQ",
           "duration_seconds": 1070,
-          "view_count": 131876,
+          "view_count": 131950,
           "like_count": 2515
         },
         {
@@ -3074,8 +3086,8 @@
           "url": "https://www.youtube.com/watch?v=0_dSWLOHKng",
           "embed_url": "https://www.youtube.com/embed/0_dSWLOHKng",
           "duration_seconds": 1278,
-          "view_count": 449319,
-          "like_count": 9590
+          "view_count": 449445,
+          "like_count": 9591
         },
         {
           "id": "z9rdrNrkvDY",
@@ -3086,8 +3098,8 @@
           "url": "https://www.youtube.com/watch?v=z9rdrNrkvDY",
           "embed_url": "https://www.youtube.com/embed/z9rdrNrkvDY",
           "duration_seconds": 1135,
-          "view_count": 1649524,
-          "like_count": 26836
+          "view_count": 1650296,
+          "like_count": 26842
         },
         {
           "id": "_uXnyhrqmsU",
@@ -3098,7 +3110,7 @@
           "url": "https://www.youtube.com/watch?v=_uXnyhrqmsU",
           "embed_url": "https://www.youtube.com/embed/_uXnyhrqmsU",
           "duration_seconds": 1231,
-          "view_count": 386747,
+          "view_count": 386794,
           "like_count": 9696
         },
         {
@@ -3110,7 +3122,7 @@
           "url": "https://www.youtube.com/watch?v=ZpXN9M0WLQ4",
           "embed_url": "https://www.youtube.com/embed/ZpXN9M0WLQ4",
           "duration_seconds": 773,
-          "view_count": 183488,
+          "view_count": 183740,
           "like_count": 2571
         },
         {
@@ -3122,7 +3134,7 @@
           "url": "https://www.youtube.com/watch?v=s_765enJBy8",
           "embed_url": "https://www.youtube.com/embed/s_765enJBy8",
           "duration_seconds": 732,
-          "view_count": 116729,
+          "view_count": 116746,
           "like_count": 3784
         },
         {
@@ -3134,7 +3146,7 @@
           "url": "https://www.youtube.com/watch?v=aH9ctWaxGgQ",
           "embed_url": "https://www.youtube.com/embed/aH9ctWaxGgQ",
           "duration_seconds": 814,
-          "view_count": 141880,
+          "view_count": 141895,
           "like_count": 3526
         }
       ]
@@ -3154,8 +3166,8 @@
           "url": "https://www.youtube.com/watch?v=Q8l1KqWsaMU",
           "embed_url": "https://www.youtube.com/embed/Q8l1KqWsaMU",
           "duration_seconds": 1766,
-          "view_count": 1293069,
-          "like_count": 23859
+          "view_count": 1408683,
+          "like_count": 25436
         },
         {
           "id": "9Kz-qwby4Ew",
@@ -3166,8 +3178,8 @@
           "url": "https://www.youtube.com/watch?v=9Kz-qwby4Ew",
           "embed_url": "https://www.youtube.com/embed/9Kz-qwby4Ew",
           "duration_seconds": 1002,
-          "view_count": 2000458,
-          "like_count": 23412
+          "view_count": 2121966,
+          "like_count": 24070
         },
         {
           "id": "XL8BtBxD1IQ",
@@ -3178,8 +3190,8 @@
           "url": "https://www.youtube.com/watch?v=XL8BtBxD1IQ",
           "embed_url": "https://www.youtube.com/embed/XL8BtBxD1IQ",
           "duration_seconds": 674,
-          "view_count": 2141090,
-          "like_count": 25154
+          "view_count": 2223911,
+          "like_count": 25602
         },
         {
           "id": "EA68LdZFr7w",
@@ -3190,8 +3202,8 @@
           "url": "https://www.youtube.com/watch?v=EA68LdZFr7w",
           "embed_url": "https://www.youtube.com/embed/EA68LdZFr7w",
           "duration_seconds": 1042,
-          "view_count": 852440,
-          "like_count": 13943
+          "view_count": 864744,
+          "like_count": 14093
         },
         {
           "id": "IIDlBDBn4Bw",
@@ -3202,8 +3214,8 @@
           "url": "https://www.youtube.com/watch?v=IIDlBDBn4Bw",
           "embed_url": "https://www.youtube.com/embed/IIDlBDBn4Bw",
           "duration_seconds": 1364,
-          "view_count": 1182175,
-          "like_count": 17475
+          "view_count": 1190471,
+          "like_count": 17566
         },
         {
           "id": "vOTsLo-nT5I",
@@ -3214,8 +3226,8 @@
           "url": "https://www.youtube.com/watch?v=vOTsLo-nT5I",
           "embed_url": "https://www.youtube.com/embed/vOTsLo-nT5I",
           "duration_seconds": 1126,
-          "view_count": 1703655,
-          "like_count": 19169
+          "view_count": 1731580,
+          "like_count": 19365
         },
         {
           "id": "dei21VQ_NuU",
@@ -3226,8 +3238,8 @@
           "url": "https://www.youtube.com/watch?v=dei21VQ_NuU",
           "embed_url": "https://www.youtube.com/embed/dei21VQ_NuU",
           "duration_seconds": 910,
-          "view_count": 1748514,
-          "like_count": 25560
+          "view_count": 1755367,
+          "like_count": 25634
         },
         {
           "id": "ZDeaO8OvjSk",
@@ -3238,8 +3250,8 @@
           "url": "https://www.youtube.com/watch?v=ZDeaO8OvjSk",
           "embed_url": "https://www.youtube.com/embed/ZDeaO8OvjSk",
           "duration_seconds": 1851,
-          "view_count": 2252028,
-          "like_count": 36995
+          "view_count": 2272814,
+          "like_count": 37270
         },
         {
           "id": "cm94WV0ReKg",
@@ -3250,8 +3262,8 @@
           "url": "https://www.youtube.com/watch?v=cm94WV0ReKg",
           "embed_url": "https://www.youtube.com/embed/cm94WV0ReKg",
           "duration_seconds": 1083,
-          "view_count": 869712,
-          "like_count": 12777
+          "view_count": 873540,
+          "like_count": 12814
         },
         {
           "id": "Ip5EiqbuBpE",
@@ -3262,8 +3274,8 @@
           "url": "https://www.youtube.com/watch?v=Ip5EiqbuBpE",
           "embed_url": "https://www.youtube.com/embed/Ip5EiqbuBpE",
           "duration_seconds": 1149,
-          "view_count": 3174082,
-          "like_count": 31337
+          "view_count": 3191253,
+          "like_count": 31437
         },
         {
           "id": "f0KK_4AaqLQ",
@@ -3274,8 +3286,8 @@
           "url": "https://www.youtube.com/watch?v=f0KK_4AaqLQ",
           "embed_url": "https://www.youtube.com/embed/f0KK_4AaqLQ",
           "duration_seconds": 1008,
-          "view_count": 2555380,
-          "like_count": 30358
+          "view_count": 2558550,
+          "like_count": 30378
         },
         {
           "id": "E4RGVl86E2U",
@@ -3286,8 +3298,8 @@
           "url": "https://www.youtube.com/watch?v=E4RGVl86E2U",
           "embed_url": "https://www.youtube.com/embed/E4RGVl86E2U",
           "duration_seconds": 1257,
-          "view_count": 3352915,
-          "like_count": 40282
+          "view_count": 3355854,
+          "like_count": 40310
         },
         {
           "id": "vDnogMSwbk4",
@@ -3298,8 +3310,8 @@
           "url": "https://www.youtube.com/watch?v=vDnogMSwbk4",
           "embed_url": "https://www.youtube.com/embed/vDnogMSwbk4",
           "duration_seconds": 2068,
-          "view_count": 2873036,
-          "like_count": 41240
+          "view_count": 2883082,
+          "like_count": 41345
         },
         {
           "id": "skdOVaiRq1c",
@@ -3310,8 +3322,8 @@
           "url": "https://www.youtube.com/watch?v=skdOVaiRq1c",
           "embed_url": "https://www.youtube.com/embed/skdOVaiRq1c",
           "duration_seconds": 938,
-          "view_count": 1394165,
-          "like_count": 19185
+          "view_count": 1396557,
+          "like_count": 19202
         }
       ]
     },
@@ -3330,7 +3342,7 @@
           "url": "https://www.youtube.com/watch?v=pU556FTWRkE",
           "embed_url": "https://www.youtube.com/embed/pU556FTWRkE",
           "duration_seconds": 2603,
-          "view_count": 20608,
+          "view_count": 20672,
           "like_count": 303
         },
         {
@@ -3342,7 +3354,7 @@
           "url": "https://www.youtube.com/watch?v=0Dv4s2P65YQ",
           "embed_url": "https://www.youtube.com/embed/0Dv4s2P65YQ",
           "duration_seconds": 1420,
-          "view_count": 53833,
+          "view_count": 53835,
           "like_count": 1686
         },
         {
@@ -3354,7 +3366,7 @@
           "url": "https://www.youtube.com/watch?v=cu4439w51ik",
           "embed_url": "https://www.youtube.com/embed/cu4439w51ik",
           "duration_seconds": 3770,
-          "view_count": 14579,
+          "view_count": 14581,
           "like_count": 131
         },
         {
@@ -3366,7 +3378,7 @@
           "url": "https://www.youtube.com/watch?v=5MGq7dSOghY",
           "embed_url": "https://www.youtube.com/embed/5MGq7dSOghY",
           "duration_seconds": 3858,
-          "view_count": 13547,
+          "view_count": 13548,
           "like_count": 248
         },
         {
@@ -3378,7 +3390,7 @@
           "url": "https://www.youtube.com/watch?v=uiMUEiilGmA",
           "embed_url": "https://www.youtube.com/embed/uiMUEiilGmA",
           "duration_seconds": 810,
-          "view_count": 27737,
+          "view_count": 27741,
           "like_count": 978
         },
         {
@@ -3438,7 +3450,7 @@
           "url": "https://www.youtube.com/watch?v=K0SZ9mdygTw",
           "embed_url": "https://www.youtube.com/embed/K0SZ9mdygTw",
           "duration_seconds": 4839,
-          "view_count": 100047,
+          "view_count": 100048,
           "like_count": 2198
         },
         {
@@ -3498,7 +3510,7 @@
           "url": "https://www.youtube.com/watch?v=zfIGAwD1jOQ",
           "embed_url": "https://www.youtube.com/embed/zfIGAwD1jOQ",
           "duration_seconds": 4031,
-          "view_count": 89994,
+          "view_count": 90000,
           "like_count": 1615
         },
         {
@@ -3582,7 +3594,7 @@
           "url": "https://www.youtube.com/watch?v=hO57mntSMl0",
           "embed_url": "https://www.youtube.com/embed/hO57mntSMl0",
           "duration_seconds": 5275,
-          "view_count": 26496,
+          "view_count": 26497,
           "like_count": 539
         },
         {
@@ -3662,8 +3674,8 @@
           "url": "https://www.youtube.com/watch?v=cQLKVzbwN7I",
           "embed_url": "https://www.youtube.com/embed/cQLKVzbwN7I",
           "duration_seconds": 4149,
-          "view_count": 32453,
-          "like_count": 366
+          "view_count": 32495,
+          "like_count": 368
         },
         {
           "id": "s06mSAGN4gM",
@@ -3674,7 +3686,7 @@
           "url": "https://www.youtube.com/watch?v=s06mSAGN4gM",
           "embed_url": "https://www.youtube.com/embed/s06mSAGN4gM",
           "duration_seconds": 3825,
-          "view_count": 52286,
+          "view_count": 52328,
           "like_count": 871
         },
         {
@@ -3686,8 +3698,8 @@
           "url": "https://www.youtube.com/watch?v=m3i2mk5hs8U",
           "embed_url": "https://www.youtube.com/embed/m3i2mk5hs8U",
           "duration_seconds": 5262,
-          "view_count": 43264,
-          "like_count": 716
+          "view_count": 43283,
+          "like_count": 717
         },
         {
           "id": "R6fZR_9kmIw",
@@ -3698,8 +3710,8 @@
           "url": "https://www.youtube.com/watch?v=R6fZR_9kmIw",
           "embed_url": "https://www.youtube.com/embed/R6fZR_9kmIw",
           "duration_seconds": 5541,
-          "view_count": 164708,
-          "like_count": 2896
+          "view_count": 164749,
+          "like_count": 2897
         },
         {
           "id": "Ll-wk8x3G_g",
@@ -3710,7 +3722,7 @@
           "url": "https://www.youtube.com/watch?v=Ll-wk8x3G_g",
           "embed_url": "https://www.youtube.com/embed/Ll-wk8x3G_g",
           "duration_seconds": 5383,
-          "view_count": 28127,
+          "view_count": 28145,
           "like_count": 442
         },
         {
@@ -3722,8 +3734,8 @@
           "url": "https://www.youtube.com/watch?v=fDQaadKysSA",
           "embed_url": "https://www.youtube.com/embed/fDQaadKysSA",
           "duration_seconds": 2314,
-          "view_count": 33219,
-          "like_count": 488
+          "view_count": 33237,
+          "like_count": 489
         },
         {
           "id": "vXb2QYOUzl4",
@@ -3734,7 +3746,7 @@
           "url": "https://www.youtube.com/watch?v=vXb2QYOUzl4",
           "embed_url": "https://www.youtube.com/embed/vXb2QYOUzl4",
           "duration_seconds": 2979,
-          "view_count": 35708,
+          "view_count": 35724,
           "like_count": 570
         },
         {
@@ -3746,7 +3758,7 @@
           "url": "https://www.youtube.com/watch?v=VqB8zMujdjM",
           "embed_url": "https://www.youtube.com/embed/VqB8zMujdjM",
           "duration_seconds": 1436,
-          "view_count": 100445,
+          "view_count": 100460,
           "like_count": 2270
         },
         {
@@ -3758,7 +3770,7 @@
           "url": "https://www.youtube.com/watch?v=mmPmNezjCi0",
           "embed_url": "https://www.youtube.com/embed/mmPmNezjCi0",
           "duration_seconds": 1349,
-          "view_count": 52065,
+          "view_count": 52077,
           "like_count": 796
         },
         {
@@ -3770,7 +3782,7 @@
           "url": "https://www.youtube.com/watch?v=urwDLyNa9FU",
           "embed_url": "https://www.youtube.com/embed/urwDLyNa9FU",
           "duration_seconds": 3186,
-          "view_count": 122243,
+          "view_count": 122277,
           "like_count": 1939
         },
         {
@@ -3782,8 +3794,8 @@
           "url": "https://www.youtube.com/watch?v=2rcJdFuNbZQ",
           "embed_url": "https://www.youtube.com/embed/2rcJdFuNbZQ",
           "duration_seconds": 4997,
-          "view_count": 1114335,
-          "like_count": 22834
+          "view_count": 1114470,
+          "like_count": 22836
         },
         {
           "id": "CbIPjrOj2Tc",
@@ -3794,7 +3806,7 @@
           "url": "https://www.youtube.com/watch?v=CbIPjrOj2Tc",
           "embed_url": "https://www.youtube.com/embed/CbIPjrOj2Tc",
           "duration_seconds": 8942,
-          "view_count": 49026,
+          "view_count": 49043,
           "like_count": 472
         },
         {
@@ -3806,7 +3818,7 @@
           "url": "https://www.youtube.com/watch?v=ccqCDD9LqCA",
           "embed_url": "https://www.youtube.com/embed/ccqCDD9LqCA",
           "duration_seconds": 7396,
-          "view_count": 33164,
+          "view_count": 33179,
           "like_count": 423
         },
         {
@@ -3818,7 +3830,7 @@
           "url": "https://www.youtube.com/watch?v=EnWz5XuOnIQ",
           "embed_url": "https://www.youtube.com/embed/EnWz5XuOnIQ",
           "duration_seconds": 7211,
-          "view_count": 36667,
+          "view_count": 36677,
           "like_count": 433
         },
         {
@@ -3830,7 +3842,7 @@
           "url": "https://www.youtube.com/watch?v=YJoegm7kiUM",
           "embed_url": "https://www.youtube.com/embed/YJoegm7kiUM",
           "duration_seconds": 7115,
-          "view_count": 42914,
+          "view_count": 42919,
           "like_count": 482
         },
         {
@@ -3842,7 +3854,7 @@
           "url": "https://www.youtube.com/watch?v=mPWvAN4hzzY",
           "embed_url": "https://www.youtube.com/embed/mPWvAN4hzzY",
           "duration_seconds": 7586,
-          "view_count": 45336,
+          "view_count": 45340,
           "like_count": 532
         },
         {
@@ -3854,8 +3866,8 @@
           "url": "https://www.youtube.com/watch?v=Taj1eHmZyWw",
           "embed_url": "https://www.youtube.com/embed/Taj1eHmZyWw",
           "duration_seconds": 8648,
-          "view_count": 64266,
-          "like_count": 762
+          "view_count": 64288,
+          "like_count": 761
         },
         {
           "id": "dWQVY_h0YXU",
@@ -3866,7 +3878,7 @@
           "url": "https://www.youtube.com/watch?v=dWQVY_h0YXU",
           "embed_url": "https://www.youtube.com/embed/dWQVY_h0YXU",
           "duration_seconds": 7282,
-          "view_count": 68961,
+          "view_count": 68974,
           "like_count": 694
         },
         {
@@ -3878,8 +3890,8 @@
           "url": "https://www.youtube.com/watch?v=8iFvM7WUUs8",
           "embed_url": "https://www.youtube.com/embed/8iFvM7WUUs8",
           "duration_seconds": 7484,
-          "view_count": 131269,
-          "like_count": 1398
+          "view_count": 131322,
+          "like_count": 1399
         },
         {
           "id": "lVdajtNpaGI",
@@ -3890,8 +3902,8 @@
           "url": "https://www.youtube.com/watch?v=lVdajtNpaGI",
           "embed_url": "https://www.youtube.com/embed/lVdajtNpaGI",
           "duration_seconds": 6608,
-          "view_count": 185618,
-          "like_count": 1965
+          "view_count": 185693,
+          "like_count": 1966
         },
         {
           "id": "TigfpYPJk1s",
@@ -3902,8 +3914,8 @@
           "url": "https://www.youtube.com/watch?v=TigfpYPJk1s",
           "embed_url": "https://www.youtube.com/embed/TigfpYPJk1s",
           "duration_seconds": 6315,
-          "view_count": 388848,
-          "like_count": 5015
+          "view_count": 388971,
+          "like_count": 5017
         },
         {
           "id": "VuQUF1VVX40",
@@ -3914,7 +3926,7 @@
           "url": "https://www.youtube.com/watch?v=VuQUF1VVX40",
           "embed_url": "https://www.youtube.com/embed/VuQUF1VVX40",
           "duration_seconds": 1113,
-          "view_count": 148702,
+          "view_count": 148823,
           "like_count": 1948
         },
         {
@@ -3938,7 +3950,7 @@
           "url": "https://www.youtube.com/watch?v=gkAyqoQkOSk",
           "embed_url": "https://www.youtube.com/embed/gkAyqoQkOSk",
           "duration_seconds": 5479,
-          "view_count": 37280,
+          "view_count": 37286,
           "like_count": 551
         },
         {
@@ -3950,7 +3962,7 @@
           "url": "https://www.youtube.com/watch?v=jFUwoCkdqAo",
           "embed_url": "https://www.youtube.com/embed/jFUwoCkdqAo",
           "duration_seconds": 2060,
-          "view_count": 32220,
+          "view_count": 32225,
           "like_count": 486
         },
         {
@@ -3962,7 +3974,7 @@
           "url": "https://www.youtube.com/watch?v=9HPsz7F0mJg",
           "embed_url": "https://www.youtube.com/embed/9HPsz7F0mJg",
           "duration_seconds": 2696,
-          "view_count": 31357,
+          "view_count": 31361,
           "like_count": 422
         },
         {
@@ -3974,7 +3986,7 @@
           "url": "https://www.youtube.com/watch?v=s266BzGNKKc",
           "embed_url": "https://www.youtube.com/embed/s266BzGNKKc",
           "duration_seconds": 1443,
-          "view_count": 27292,
+          "view_count": 27296,
           "like_count": 387
         },
         {
@@ -3986,7 +3998,7 @@
           "url": "https://www.youtube.com/watch?v=ip3XnTpcxoA",
           "embed_url": "https://www.youtube.com/embed/ip3XnTpcxoA",
           "duration_seconds": 1462,
-          "view_count": 27392,
+          "view_count": 27396,
           "like_count": 438
         },
         {
@@ -3998,7 +4010,7 @@
           "url": "https://www.youtube.com/watch?v=bJFtcwLSNxI",
           "embed_url": "https://www.youtube.com/embed/bJFtcwLSNxI",
           "duration_seconds": 4710,
-          "view_count": 68393,
+          "view_count": 68409,
           "like_count": 1081
         }
       ]
@@ -4018,8 +4030,8 @@
           "url": "https://www.youtube.com/watch?v=f-D4266zN_U",
           "embed_url": "https://www.youtube.com/embed/f-D4266zN_U",
           "duration_seconds": 1481,
-          "view_count": 240532,
-          "like_count": 4729
+          "view_count": 249366,
+          "like_count": 4840
         },
         {
           "id": "TbKkN1cesTo",
@@ -4030,8 +4042,8 @@
           "url": "https://www.youtube.com/watch?v=TbKkN1cesTo",
           "embed_url": "https://www.youtube.com/embed/TbKkN1cesTo",
           "duration_seconds": 5762,
-          "view_count": 811046,
-          "like_count": 6610
+          "view_count": 820292,
+          "like_count": 6650
         },
         {
           "id": "Em6tbhj9o6A",
@@ -4042,8 +4054,8 @@
           "url": "https://www.youtube.com/watch?v=Em6tbhj9o6A",
           "embed_url": "https://www.youtube.com/embed/Em6tbhj9o6A",
           "duration_seconds": 3924,
-          "view_count": 314951,
-          "like_count": 2915
+          "view_count": 316089,
+          "like_count": 2922
         },
         {
           "id": "SyHM5hNPAEo",
@@ -4054,8 +4066,8 @@
           "url": "https://www.youtube.com/watch?v=SyHM5hNPAEo",
           "embed_url": "https://www.youtube.com/embed/SyHM5hNPAEo",
           "duration_seconds": 5926,
-          "view_count": 641186,
-          "like_count": 5565
+          "view_count": 644601,
+          "like_count": 5581
         },
         {
           "id": "1NHPDzpfR6Y",
@@ -4066,8 +4078,8 @@
           "url": "https://www.youtube.com/watch?v=1NHPDzpfR6Y",
           "embed_url": "https://www.youtube.com/embed/1NHPDzpfR6Y",
           "duration_seconds": 2667,
-          "view_count": 1026434,
-          "like_count": 12716
+          "view_count": 1029988,
+          "like_count": 12742
         },
         {
           "id": "1NQwfImTseU",
@@ -4078,8 +4090,8 @@
           "url": "https://www.youtube.com/watch?v=1NQwfImTseU",
           "embed_url": "https://www.youtube.com/embed/1NQwfImTseU",
           "duration_seconds": 1094,
-          "view_count": 185853,
-          "like_count": 2847
+          "view_count": 185949,
+          "like_count": 2849
         }
       ]
     },
@@ -4090,6 +4102,18 @@
       "lang": "en",
       "videos": [
         {
+          "id": "hYZuc-i-7Js",
+          "title": "AI Cryptography Threat",
+          "description": "The AI Daily Brief helps you understand the most important news and discussions in AI. \nSubscribe to the podcast version of The AI Daily Brief wherever you listen: https://pod.link/1680633614\nGet it a",
+          "thumbnail": "https://i.ytimg.com/vi/hYZuc-i-7Js/hqdefault.jpg",
+          "published_at": "2026-12-05T00:34:50Z",
+          "url": "https://www.youtube.com/watch?v=hYZuc-i-7Js",
+          "embed_url": "https://www.youtube.com/embed/hYZuc-i-7Js",
+          "duration_seconds": 1930,
+          "view_count": 3108,
+          "like_count": 52
+        },
+        {
           "id": "n9X9Lbudu9M",
           "title": "Why OpenAI and Anthropic Must Release Their Secret Models",
           "description": "The AI Daily Brief helps you understand the most important news and discussions in AI. \nSubscribe to the podcast version of The AI Daily Brief wherever you listen: https://pod.link/1680633614\nGet it a",
@@ -4098,8 +4122,8 @@
           "url": "https://www.youtube.com/watch?v=n9X9Lbudu9M",
           "embed_url": "https://www.youtube.com/embed/n9X9Lbudu9M",
           "duration_seconds": 2035,
-          "view_count": 6368,
-          "like_count": 88
+          "view_count": 6900,
+          "like_count": 95
         },
         {
           "id": "Ibq4998Mujs",
@@ -4110,8 +4134,8 @@
           "url": "https://www.youtube.com/watch?v=Ibq4998Mujs",
           "embed_url": "https://www.youtube.com/embed/Ibq4998Mujs",
           "duration_seconds": 1316,
-          "view_count": 4682,
-          "like_count": 77
+          "view_count": 5066,
+          "like_count": 81
         },
         {
           "id": "GtCCv2s5TD4",
@@ -4122,8 +4146,8 @@
           "url": "https://www.youtube.com/watch?v=GtCCv2s5TD4",
           "embed_url": "https://www.youtube.com/embed/GtCCv2s5TD4",
           "duration_seconds": 1828,
-          "view_count": 8536,
-          "like_count": 110
+          "view_count": 8755,
+          "like_count": 113
         },
         {
           "id": "ZwmxdMyfEkU",
@@ -4134,7 +4158,7 @@
           "url": "https://www.youtube.com/watch?v=ZwmxdMyfEkU",
           "embed_url": "https://www.youtube.com/embed/ZwmxdMyfEkU",
           "duration_seconds": 1813,
-          "view_count": 5641,
+          "view_count": 5715,
           "like_count": 61
         },
         {
@@ -4146,8 +4170,8 @@
           "url": "https://www.youtube.com/watch?v=iRljOWmhrMg",
           "embed_url": "https://www.youtube.com/embed/iRljOWmhrMg",
           "duration_seconds": 1559,
-          "view_count": 7825,
-          "like_count": 95
+          "view_count": 7888,
+          "like_count": 96
         },
         {
           "id": "jEVuZeU9yoA",
@@ -4158,7 +4182,7 @@
           "url": "https://www.youtube.com/watch?v=jEVuZeU9yoA",
           "embed_url": "https://www.youtube.com/embed/jEVuZeU9yoA",
           "duration_seconds": 1611,
-          "view_count": 7734,
+          "view_count": 7775,
           "like_count": 94
         },
         {
@@ -4170,7 +4194,7 @@
           "url": "https://www.youtube.com/watch?v=_KDnFZ3uuC8",
           "embed_url": "https://www.youtube.com/embed/_KDnFZ3uuC8",
           "duration_seconds": 1471,
-          "view_count": 5962,
+          "view_count": 5981,
           "like_count": 78
         },
         {
@@ -4182,7 +4206,7 @@
           "url": "https://www.youtube.com/watch?v=9DrvWVeBZEM",
           "embed_url": "https://www.youtube.com/embed/9DrvWVeBZEM",
           "duration_seconds": 1653,
-          "view_count": 4751,
+          "view_count": 4769,
           "like_count": 72
         },
         {
@@ -4194,7 +4218,7 @@
           "url": "https://www.youtube.com/watch?v=-olL-f4RGrw",
           "embed_url": "https://www.youtube.com/embed/-olL-f4RGrw",
           "duration_seconds": 1774,
-          "view_count": 11019,
+          "view_count": 11048,
           "like_count": 109
         },
         {
@@ -4206,7 +4230,7 @@
           "url": "https://www.youtube.com/watch?v=3m3nnfJfAxA",
           "embed_url": "https://www.youtube.com/embed/3m3nnfJfAxA",
           "duration_seconds": 1459,
-          "view_count": 6784,
+          "view_count": 6786,
           "like_count": 80
         },
         {
@@ -4218,7 +4242,7 @@
           "url": "https://www.youtube.com/watch?v=3TH7QVL59V4",
           "embed_url": "https://www.youtube.com/embed/3TH7QVL59V4",
           "duration_seconds": 1578,
-          "view_count": 8679,
+          "view_count": 8687,
           "like_count": 119
         },
         {
@@ -4230,7 +4254,7 @@
           "url": "https://www.youtube.com/watch?v=xskAzAc_0ws",
           "embed_url": "https://www.youtube.com/embed/xskAzAc_0ws",
           "duration_seconds": 1584,
-          "view_count": 6650,
+          "view_count": 6661,
           "like_count": 75
         },
         {
@@ -4242,7 +4266,7 @@
           "url": "https://www.youtube.com/watch?v=uSzew8QPRX0",
           "embed_url": "https://www.youtube.com/embed/uSzew8QPRX0",
           "duration_seconds": 1492,
-          "view_count": 8371,
+          "view_count": 8378,
           "like_count": 102
         },
         {
@@ -4254,7 +4278,7 @@
           "url": "https://www.youtube.com/watch?v=YN4fId6Jn8k",
           "embed_url": "https://www.youtube.com/embed/YN4fId6Jn8k",
           "duration_seconds": 1462,
-          "view_count": 6871,
+          "view_count": 6875,
           "like_count": 77
         },
         {
@@ -4266,7 +4290,7 @@
           "url": "https://www.youtube.com/watch?v=X8Nfe1smEYI",
           "embed_url": "https://www.youtube.com/embed/X8Nfe1smEYI",
           "duration_seconds": 1709,
-          "view_count": 6498,
+          "view_count": 6500,
           "like_count": 86
         },
         {
@@ -4278,7 +4302,7 @@
           "url": "https://www.youtube.com/watch?v=zXrty-ZAIUo",
           "embed_url": "https://www.youtube.com/embed/zXrty-ZAIUo",
           "duration_seconds": 1329,
-          "view_count": 8669,
+          "view_count": 8677,
           "like_count": 127
         },
         {
@@ -4290,7 +4314,7 @@
           "url": "https://www.youtube.com/watch?v=1kf1QWG_YKQ",
           "embed_url": "https://www.youtube.com/embed/1kf1QWG_YKQ",
           "duration_seconds": 1566,
-          "view_count": 21385,
+          "view_count": 21387,
           "like_count": 317
         },
         {
@@ -4302,7 +4326,7 @@
           "url": "https://www.youtube.com/watch?v=Dt7Q_VQxGHc",
           "embed_url": "https://www.youtube.com/embed/Dt7Q_VQxGHc",
           "duration_seconds": 1765,
-          "view_count": 12473,
+          "view_count": 12477,
           "like_count": 166
         },
         {
@@ -4326,7 +4350,7 @@
           "url": "https://www.youtube.com/watch?v=mJMKygU_G5g",
           "embed_url": "https://www.youtube.com/embed/mJMKygU_G5g",
           "duration_seconds": 1796,
-          "view_count": 8920,
+          "view_count": 8928,
           "like_count": 101
         },
         {
@@ -4350,8 +4374,8 @@
           "url": "https://www.youtube.com/watch?v=M-o7viCDaBw",
           "embed_url": "https://www.youtube.com/embed/M-o7viCDaBw",
           "duration_seconds": 1831,
-          "view_count": 9178,
-          "like_count": 140
+          "view_count": 9183,
+          "like_count": 141
         },
         {
           "id": "INC89yHLexM",
@@ -4398,7 +4422,7 @@
           "url": "https://www.youtube.com/watch?v=Es59icF3nZg",
           "embed_url": "https://www.youtube.com/embed/Es59icF3nZg",
           "duration_seconds": 1598,
-          "view_count": 13796,
+          "view_count": 13801,
           "like_count": 181
         },
         {
@@ -4410,7 +4434,7 @@
           "url": "https://www.youtube.com/watch?v=QSZKZHeGZr4",
           "embed_url": "https://www.youtube.com/embed/QSZKZHeGZr4",
           "duration_seconds": 2536,
-          "view_count": 8985,
+          "view_count": 8991,
           "like_count": 104
         },
         {
@@ -4422,7 +4446,7 @@
           "url": "https://www.youtube.com/watch?v=9VHxHcU0uVY",
           "embed_url": "https://www.youtube.com/embed/9VHxHcU0uVY",
           "duration_seconds": 1584,
-          "view_count": 8837,
+          "view_count": 8839,
           "like_count": 135
         },
         {
@@ -4434,20 +4458,8 @@
           "url": "https://www.youtube.com/watch?v=A2DeaJXO6Fg",
           "embed_url": "https://www.youtube.com/embed/A2DeaJXO6Fg",
           "duration_seconds": 1835,
-          "view_count": 12206,
+          "view_count": 12214,
           "like_count": 133
-        },
-        {
-          "id": "Dz4_db_rRDE",
-          "title": "New Leading AI Models as Benchmarks Shift",
-          "description": "Artificial Analysis overhauls the Intelligence Index with version five, and the new benchmarks reshuffle the AI model leaderboard. NLW breaks down what changed, why private datasets and agentic tasks ",
-          "thumbnail": "https://i.ytimg.com/vi/Dz4_db_rRDE/hqdefault.jpg",
-          "published_at": "2026-10-30T10:22:26Z",
-          "url": "https://www.youtube.com/watch?v=Dz4_db_rRDE",
-          "embed_url": "https://www.youtube.com/embed/Dz4_db_rRDE",
-          "duration_seconds": 1605,
-          "view_count": 7833,
-          "like_count": 80
         }
       ]
     }
