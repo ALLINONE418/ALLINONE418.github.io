@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T20:15:56.628530+00:00",
-  "updated_display": "Dec 05, 2026 20:15 UTC",
+  "updated_at": "2026-12-06T07:01:43.093013+00:00",
+  "updated_display": "Dec 06, 2026 07:01 UTC",
   "sections": [
     {
       "title": "Equities 股票",
@@ -163,8 +163,8 @@
           "key": "silver",
           "name": "Silver",
           "sub": "XAG/USD",
-          "price": "45.6830",
-          "chg": "+2.88%",
+          "price": "46.1230",
+          "chg": "+3.87%",
           "up": true,
           "chg_6m": "N/A",
           "up_6m": true,
@@ -173,7 +173,7 @@
           "chg_3y": "N/A",
           "up_3y": true,
           "range52": "40.0520 – 121.30",
-          "raw_price": 45.68299865722656
+          "raw_price": 46.12300109863281
         },
         {
           "key": "wti",
@@ -211,8 +211,8 @@
           "key": "copper",
           "name": "Copper",
           "sub": "LME",
-          "price": "5.5780",
-          "chg": "+0.02%",
+          "price": "5.6555",
+          "chg": "+1.41%",
           "up": true,
           "chg_6m": "N/A",
           "up_6m": true,
@@ -221,7 +221,7 @@
           "chg_3y": "N/A",
           "up_3y": true,
           "range52": "5.2100 – 6.8300",
-          "raw_price": 5.578000068664551
+          "raw_price": 5.6554999351501465
         },
         {
           "key": "natgas",
@@ -248,8 +248,8 @@
           "key": "btc",
           "name": "Bitcoin",
           "sub": "BTC/USD",
-          "price": "$43,241",
-          "chg": "-10.46%",
+          "price": "$43,683",
+          "chg": "-2.71%",
           "up": false,
           "chg_6m": "N/A",
           "up_6m": true,
@@ -258,14 +258,14 @@
           "chg_3y": "N/A",
           "up_3y": true,
           "range52": "N/A",
-          "raw_price": 43241
+          "raw_price": 43683
         },
         {
           "key": "eth",
           "name": "Ethereum",
           "sub": "ETH/USD",
-          "price": "$1,315",
-          "chg": "-14.18%",
+          "price": "$1,392",
+          "chg": "-0.95%",
           "up": false,
           "chg_6m": "N/A",
           "up_6m": true,
@@ -274,15 +274,15 @@
           "chg_3y": "N/A",
           "up_3y": true,
           "range52": "N/A",
-          "raw_price": 1314.61
+          "raw_price": 1392.14
         },
         {
           "key": "sol",
           "name": "Solana",
           "sub": "SOL/USD",
-          "price": "$56.42",
-          "chg": "-8.37%",
-          "up": false,
+          "price": "$58.57",
+          "chg": "+1.88%",
+          "up": true,
           "chg_6m": "N/A",
           "up_6m": true,
           "chg_1y": "N/A",
@@ -290,14 +290,14 @@
           "chg_3y": "N/A",
           "up_3y": true,
           "range52": "N/A",
-          "raw_price": 56.42
+          "raw_price": 58.57
         },
         {
           "key": "bnb",
           "name": "BNB",
           "sub": "BNB/USD",
-          "price": "$423.88",
-          "chg": "-11.37%",
+          "price": "$436.20",
+          "chg": "-0.85%",
           "up": false,
           "chg_6m": "N/A",
           "up_6m": true,
@@ -306,14 +306,14 @@
           "chg_3y": "N/A",
           "up_3y": true,
           "range52": "N/A",
-          "raw_price": 423.88
+          "raw_price": 436.2
         },
         {
           "key": "xrp",
           "name": "XRP",
           "sub": "XRP/USD",
-          "price": "$0.7322",
-          "chg": "-4.77%",
+          "price": "$0.7415",
+          "chg": "-0.12%",
           "up": false,
           "chg_6m": "N/A",
           "up_6m": true,
@@ -322,7 +322,7 @@
           "chg_3y": "N/A",
           "up_3y": true,
           "range52": "N/A",
-          "raw_price": 0.732207
+          "raw_price": 0.741539
         }
       ]
     },
@@ -365,8 +365,8 @@
           "key": "gbpusd",
           "name": "GBP/USD",
           "sub": "Cable",
-          "price": "1.2966",
-          "chg": "+0.01%",
+          "price": "1.2988",
+          "chg": "+0.17%",
           "up": true,
           "chg_6m": "N/A",
           "up_6m": true,
@@ -375,14 +375,14 @@
           "chg_3y": "N/A",
           "up_3y": true,
           "range52": "1.2920 – 1.3847",
-          "raw_price": 1.2965795993804932
+          "raw_price": 1.2987687587738037
         },
         {
           "key": "dxy",
           "name": "DXY",
           "sub": "Dollar Index",
-          "price": "104.900",
-          "chg": "-0.17%",
+          "price": "104.945",
+          "chg": "-0.13%",
           "up": false,
           "chg_6m": "N/A",
           "up_6m": true,
@@ -391,14 +391,14 @@
           "chg_3y": "N/A",
           "up_3y": true,
           "range52": "95.550 – 105.310",
-          "raw_price": 104.9000015258789
+          "raw_price": 104.945
         },
         {
           "key": "usdcny",
           "name": "USD/CNY",
           "sub": "Offshore CNH",
-          "price": "6.6548",
-          "chg": "+0.05%",
+          "price": "6.6693",
+          "chg": "+0.27%",
           "up": true,
           "chg_6m": "N/A",
           "up_6m": true,
@@ -407,7 +407,7 @@
           "chg_3y": "N/A",
           "up_3y": true,
           "range52": "6.6480 – 7.0710",
-          "raw_price": 6.654799938201904
+          "raw_price": 6.669300079345703
         },
         {
           "key": "usdchf",
