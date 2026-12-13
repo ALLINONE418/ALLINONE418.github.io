@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T05:41:10.035357+00:00",
-  "updated_display": "Dec 12, 2026 05:41 UTC",
+  "updated_at": "2026-12-13T04:12:51.437650+00:00",
+  "updated_display": "Dec 13, 2026 04:12 UTC",
   "sections": [
     {
       "title": "Equities 股票",
@@ -120,7 +120,7 @@
           "chg_3y": "N/A",
           "up_3y": true,
           "range52": "3.96% – 5.36%",
-          "raw_price": 4.883000373840332
+          "raw_price": 4.882999897003174
         },
         {
           "key": "ust2",
@@ -248,8 +248,8 @@
           "key": "btc",
           "name": "Bitcoin",
           "sub": "BTC/USD",
-          "price": "$47,513",
-          "chg": "+1.81%",
+          "price": "$47,911",
+          "chg": "+0.92%",
           "up": true,
           "chg_6m": "N/A",
           "up_6m": true,
@@ -258,14 +258,14 @@
           "chg_3y": "N/A",
           "up_3y": true,
           "range52": "N/A",
-          "raw_price": 47513
+          "raw_price": 47911
         },
         {
           "key": "eth",
           "name": "Ethereum",
           "sub": "ETH/USD",
-          "price": "$1,459",
-          "chg": "+0.83%",
+          "price": "$1,470",
+          "chg": "+0.85%",
           "up": true,
           "chg_6m": "N/A",
           "up_6m": true,
@@ -274,15 +274,15 @@
           "chg_3y": "N/A",
           "up_3y": true,
           "range52": "N/A",
-          "raw_price": 1458.92
+          "raw_price": 1470.5
         },
         {
           "key": "sol",
           "name": "Solana",
           "sub": "SOL/USD",
-          "price": "$58.03",
-          "chg": "+0.61%",
-          "up": true,
+          "price": "$57.68",
+          "chg": "-0.17%",
+          "up": false,
           "chg_6m": "N/A",
           "up_6m": true,
           "chg_1y": "N/A",
@@ -290,14 +290,14 @@
           "chg_3y": "N/A",
           "up_3y": true,
           "range52": "N/A",
-          "raw_price": 58.03
+          "raw_price": 57.68
         },
         {
           "key": "bnb",
           "name": "BNB",
           "sub": "BNB/USD",
-          "price": "$448.04",
-          "chg": "+1.59%",
+          "price": "$452.86",
+          "chg": "+1.06%",
           "up": true,
           "chg_6m": "N/A",
           "up_6m": true,
@@ -306,14 +306,14 @@
           "chg_3y": "N/A",
           "up_3y": true,
           "range52": "N/A",
-          "raw_price": 448.04
+          "raw_price": 452.86
         },
         {
           "key": "xrp",
           "name": "XRP",
           "sub": "XRP/USD",
-          "price": "$0.7826",
-          "chg": "+0.07%",
+          "price": "$0.7832",
+          "chg": "+0.53%",
           "up": true,
           "chg_6m": "N/A",
           "up_6m": true,
@@ -322,7 +322,7 @@
           "chg_3y": "N/A",
           "up_3y": true,
           "range52": "N/A",
-          "raw_price": 0.782579
+          "raw_price": 0.783161
         }
       ]
     },
@@ -365,8 +365,8 @@
           "key": "gbpusd",
           "name": "GBP/USD",
           "sub": "Cable",
-          "price": "1.2908",
-          "chg": "+0.01%",
+          "price": "1.2918",
+          "chg": "+0.09%",
           "up": true,
           "chg_6m": "N/A",
           "up_6m": true,
@@ -375,7 +375,7 @@
           "chg_3y": "N/A",
           "up_3y": true,
           "range52": "1.2897 – 1.3847",
-          "raw_price": 1.2907721996307373
+          "raw_price": 1.2917894124984741
         },
         {
           "key": "dxy",
